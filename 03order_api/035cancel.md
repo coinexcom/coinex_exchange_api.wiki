@@ -5,13 +5,14 @@
 * Signature required: Yes
 * Request Header:
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
-* Request Url:[https://api.coinex.com/v1/order/pending](https://api.coinex.com/v1/order/pending)
+* Request Url:[https://api.coinex.com/v1/order/pending](https://api.coinex.com/v1/order/pending?id=123&market=BTCBCH&tonce=1513746038205&access_id=BFFA64957AA240F6BBEA26F4E07EC0D9
+)
 * Request parameter：
   
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | order_id | Integer | Yes | Unexecuted order No |
+  | id | Integer | Yes | Unexecuted order No |
   | market | String | Yes | See <API invocation description·market> |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds since Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
@@ -39,14 +40,8 @@
 
 ```
 # Request
-DELETE https://api.coinex.com/v1/order/pending
-# Request.Body
-{
-  "access_id":"	BFFA64957AA240F6BBEA26F4E07EC0D9",
-  "order_id": 123,
-  "market":"BTCBCH",  # market type
-  "tonce: 1513746038205
-}
+DELETE https://api.coinex.com/v1/order/pending?id=123&market=BTCBCH&tonce=1513746038205&access_id=BFFA64957AA240F6BBEA26F4E07EC0D9
+
 # Response
 {
   "code": 0,

@@ -14,7 +14,7 @@
   | access_id | String | Yes | access_id |
   | market | String | Yes | See <API invocation description·market> |
   | type | String | Yes | sell: sell order;<br>buy: buy order； |
-  | amount | String | Yes | order amount, min. 0.0001, accurate to 8 decimal places |
+  | amount | String | Yes | order amount, min. 0.001, accurate to 8 decimal places |
   | price | String | Yes | order amount, accurate to 8 decimal places |
   | source_id | String | no | user defines number and return |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
