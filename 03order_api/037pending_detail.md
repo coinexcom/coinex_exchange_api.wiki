@@ -1,7 +1,7 @@
 
  # Acquire Unexecuted Order Detail
 
-* Request description: Acquire unexecuted order details and access frequency is 10 times per second.
+* Request description: Acquire unexecuted order details.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

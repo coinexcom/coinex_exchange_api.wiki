@@ -1,6 +1,6 @@
 # Acquire Finished Order List
 
-* Request description: Acquire executed order list, including datas in last 2 days and access frequency is 10 times per second
+* Request description: Acquire executed order list, including datas in last 2 days.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

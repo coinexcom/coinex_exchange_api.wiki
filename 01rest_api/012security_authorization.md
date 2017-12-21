@@ -3,13 +3,13 @@
 2. All input and output data are in JSON format.
 3. Visit Root URL：https://api.coinex.com/v1 
 4. Signature is required for trading API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
-5. Min. trading unit for all varieties: **0.01**
+5. Min. trading unit for all varieties: **0.001**
 6. Request header information must be declared：User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36
 
 
 ## Acquireaccess\_id/secret\_key
 
-Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquireaccess\_id/secret\_key in *Account Center** &gt; **API Key**.
+Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquire access\_id/secret\_key in **Account Center** &gt; **API Key**.
 
 > access\_id：To mark identity of API invoker 
 > 
@@ -79,7 +79,7 @@ Use MD5 algorithm to encrypt the signature string, convert encrypted result to u
 ```
 authorization: C6F0DDA352101C2258F992A277397F4A
 ```
-## Market Field List
+## Support Market List
    [https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
 
 ## Return to Data Structure Description

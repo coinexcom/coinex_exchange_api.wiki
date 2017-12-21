@@ -1,6 +1,6 @@
 # Place Market Order
 
-* Request description: Access frequency is 10 times per second
+* Request description:place market order. 
 * Request type: POST 
 * Signature required: Yes
 * Request Header: 

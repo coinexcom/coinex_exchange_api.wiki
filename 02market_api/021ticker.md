@@ -44,6 +44,7 @@ GET https://api.coinex.com/v1/market/ticker?market=btcbch
   "message": "Ok"
 }
 ```
+# Acquire All Market Data
 
 * Request description: acquire all market data
 * Request type: GET 

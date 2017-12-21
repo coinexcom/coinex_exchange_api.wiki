@@ -4,12 +4,6 @@
 * Request type: GET 
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
-* Request parameter：
-
- None 
-
-* Return value description：
-  
   
 * Example：
 

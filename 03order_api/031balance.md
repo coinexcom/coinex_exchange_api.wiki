@@ -1,6 +1,6 @@
 # Inquire Account Info
 
-* Request description：Inquire account asset constructure and access frequency is 3 times per second
+* Request description：Inquire account asset constructure. 
 * Request type: GET  
 * Signature required: Yes
 * Request Header:  

@@ -1,6 +1,6 @@
 # Place Limit Order
 
-* Request description: Access frequency is 10 times per second
+* Request description:place limit order. 
 * Request type: POST 
 * Signature required: Yes
 * Request Header: 

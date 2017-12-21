@@ -26,11 +26,20 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [API Invocation Description (**Must Read**)](041request_description)<br>
 * [Code Error Description](042error_code)<br>
 
+**System API**
+* [Ping](048ping)<br>
+* [System Time](049time)<br>
+
 **Market API**
 * [Price API](047price)<br>
 * [Market Depth API](044depth)<br>
 * [Latest Transaction API](045deals)<br>
 * [K-Line Data API](046kline)<br>
+
+**Trading API**
+* [ID Verification API](050id_verification)<br>
+* [Asset API](051asset)<br>
+* [Order API](052order)<br>
 
 ***
 

@@ -1,6 +1,6 @@
 
 # Acquire User Order History
-* Request description: Acquire user order history and access frequency is 10 times per second.
+* Request description: Acquire user order history.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

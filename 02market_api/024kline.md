@@ -1,6 +1,6 @@
 # Acquire K-Line Data
 
-* Request description: Acquire k-line data for specified period, including latest 2000 datas
+* Request description: Acquire k-line data for specified period, including latest 1000 datas
 * Request type: GET
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/kline](https://api.coinex.com/v1/market/kline)

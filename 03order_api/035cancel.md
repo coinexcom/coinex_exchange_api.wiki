@@ -1,6 +1,6 @@
 # Cancel Order List
 
-* Request description: Cancel unexecuted order and access frequency is 10 times per second
+* Request description: Cancel unexecuted order. 
 * Request type: DELETE
 * Signature required: Yes
 * Request Header:

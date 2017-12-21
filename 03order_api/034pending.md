@@ -1,6 +1,6 @@
 # Acquire Unfinished Order List
 
-* Request description: Acquire unfinished order list, and access frequency is 10 times per second 
+* Request description: Acquire unfinished order list. 
 * Request type: GET 
 * Signature required: Yes
 * Request Header:
