@@ -1,0 +1,26 @@
+## Invocation Instruction
+
+* Link address for WebSocket：wss://socket.coinex.com/
+* API usage is based on plans in Websocket Protocol [JSON RPC](http://json-rpc.org/wiki/specification). Previous subscription will be cancelled if repeated subscription is made for data of the same kind.
+
+## market field list
+
+[https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
+
+## Request parameter description：
+
+* method: methos, String.
+* params: parameter, Array.
+* id: Request id, Integer.
+
+## Return value description
+
+* result: Json object, null for failure.
+* error: Json objesct, null for success, non-null for failure.
+* id: Request id, Integer.
+
+## push value description
+
+* method: method, String
+* params: parameter, Array
+* id: Null

@@ -1,1 +1,38 @@
-Welcome to the coinex_exchange_api wiki!
+# CoinEx Quantitative Trading API Introduction
+
+Open and simple, CoinEx API makes sure that you can build your own trading tools to achieve a more effective trading strategy. CoinEx API is now available for these features:
+
+### HTTP API Introduction
+* [API Invocation Description (**Must Read**)](012security_authorization)<br>
+* [Code Error Description](013error_code)<br>
+
+**Market API**
+* [Acquire Market Statistics](021ticker)<br>
+* [Acquire Market Depth](022depth)<br>
+* [Acquire Latest Transaction Data](023deals)<br>
+* [Acquire K-Line Data](024kline)<br>
+
+**Trading API**
+* [Inquire Account Info](031balance)<br>
+* [Place Limit Order](032limit_order)<br>
+* [Place Market Order](033market_order)<br>
+* [Acquire Unexecuted Order List](034pending)<br>
+* [Acquire Unexecuted Order Detail](034pending)<br>
+* [Acquire Executed Order List](036finished)<br>
+* [Acquire Executed Order Detail](036finished)<br>
+* [Cancel Order](035cancel)<br>
+
+### WebSocket API Introduction
+* [API Invocation Description (**Must Read**)](041request_description)<br>
+* [Code Error Description](042error_code)<br>
+
+**Market API**
+* [Price API](047price)<br>
+* [Market Depth API](044depth)<br>
+* [Latest Transaction API](045deals)<br>
+* [K-Line Data API](046kline)<br>
+
+***
+
+If any problems occur when using API, please contact us: support@coinex.com
+
