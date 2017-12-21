@@ -39,7 +39,7 @@ See request count and merge constraint here [Acquire market depth](022depth)
  }
 ```
 
-* #### **Subscribe**market depth
+* #### Subscribe market depth
 
 ```
 #Example

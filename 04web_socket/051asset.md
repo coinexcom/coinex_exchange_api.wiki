@@ -29,7 +29,7 @@
  }
 ```
 
-* #### **Subscribe**Asset
+* #### Subscribe Asset
 
 ```
 #Example

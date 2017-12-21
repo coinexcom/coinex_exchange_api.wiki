@@ -1,6 +1,6 @@
 ## Price API
 
-* #### **Acquire latest order price**
+* #### Acquire latest order price
 
 ```
 #example
@@ -22,7 +22,7 @@
 }
 ```
 
-* #### **Subscribe latest order price**
+* ### Subscribe latest order price
 
 ```
 #example

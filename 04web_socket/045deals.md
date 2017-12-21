@@ -1,6 +1,6 @@
 ## Latest executed order API
 
-* #### **Acquire latest executed order list**
+* #### Acquire latest executed order list
 
 ```
 #示例
@@ -29,7 +29,7 @@
 }
 ```
 
-* #### **subscribe latest executed order list**
+* #### Subscribe latest executed order list
 
 ```
 #example

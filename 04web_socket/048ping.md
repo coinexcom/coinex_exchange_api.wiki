@@ -1,6 +1,6 @@
 ## PING 
 
-* #### **Ping**
+* #### Ping
 
 ```
 #example

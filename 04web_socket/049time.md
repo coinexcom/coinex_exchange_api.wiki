@@ -1,6 +1,6 @@
 ## PING 
 
-* #### **Server time**
+* ### Server time
 
 ```
 #example

@@ -3,8 +3,8 @@
 * [Code error description](013error_code)<br>
 
    **Market API**
-* [Market](020market)<br>
-* [Acquire Market Statistics](021tricker)<br>
+* [Acquire Market List](020market)<br>
+* [Acquire Market Statistics](021ticker)<br>
 * [Acquire Market Depth](022depth)<br>
 * [Acquire Latest Transaction Data](023deals)<br>
 * [Acquire K-Line Data](024kline)<br>
