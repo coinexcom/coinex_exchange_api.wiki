@@ -7,7 +7,6 @@
 | 2 | Parameter error |
 | 25 | Signature error |
 | 107 | Insufficient balance |
-| 213 | Frequent request |
 | 600 | Order number does not exist |
 | 601 | Other user's order |
 | 602 | Below min. buy/sell limit |

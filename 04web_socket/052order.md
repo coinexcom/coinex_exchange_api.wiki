@@ -111,7 +111,8 @@
 {
   "method": "order.update", 
   "params": [
-   {
+   3,      #event: event type，Integer, 1: PUT, 2: UPDATE, 3: FINISH
+   [{
         "amount": "1",
         "ctime":1513735851.478356,
         "deal_fee": "0.0001",
@@ -129,7 +130,7 @@
         "taker_fee": "0.001", 
         "type": 1, # 1 limit order, 2 market order.
         "user":5, 
-      } 
+      }]
   ], 
   "id": null
 }
