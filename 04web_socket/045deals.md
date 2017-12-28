@@ -9,7 +9,9 @@
 {
   "method":"deals.query",
   "params":[
-    "BTCBCH"                        #1.market: See<API invocation description·market> 
+    "BTCBCH",                       #1.market: See<API invocation description·market> 
+    "10",                           #2.limit
+    "0"                             #3.last_id:largest ID of last returned result
   ],
   "id":16
 }
