@@ -14,7 +14,7 @@ access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205&secret_key=B51068
 
 ### 2.Use 32-bit MD5 Algorithm Signature
 
-Use MD5 algorithm to encrypt the signature string, convert encrypted result to uppercase, get signature data and put signature data in **HTTP Header - authorization**:
+Use MD5 algorithm to encrypt the signature string, convert encrypted result to uppercase, get signature data and put signature data in **params**:
 ```
 authorization: C6F0DDA352101C2258F992A277397F4A
 ```
