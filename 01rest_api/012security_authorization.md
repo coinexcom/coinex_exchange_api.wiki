@@ -33,13 +33,14 @@ _POST_:
     "market": "BTCBCH",
     "type" : "buy",
     "price": "10",
-    "amount": "1.0"
+    "amount": "1.0",
+    "tonce": 1513746038205
 }; 
 ```
 
 _GET_:
 ```
-access_id=4DA36FFC61334695A66F8D29020EB589&market=BTCBCH&type=buy&price=680&amount=1.0
+access_id=4DA36FFC61334695A66F8D29020EB589&market=BTCBCH&type=buy&price=680&amount=1.0&tonce=1513746038205
 ```
 
 
@@ -52,25 +53,26 @@ _POST_:
     "amount": "1.0",
     "market": "BTCBCH",
     "price": "10",
+    "tonce": 1513746038205,
     "type: "buy"
 }; 
 ```
 
 _GET_:
 ```
-access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&type=buy
+access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy
 ```
 
 #### 2. Generate String To Sign
 Use & match the sorted parameters as follows:
 ```
-access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&type=buy
+access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy
 ```
 
 Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F：
  
 ```
-access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F 
+access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F 
 ```
 
 ## Use 32-bit MD5 Algorithm Signature
