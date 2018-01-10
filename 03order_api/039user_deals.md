@@ -1,5 +1,5 @@
 
-# Acquire User Order History
+# Acquire User Deal History
 * Request description: Acquire user order history.
 * Request type: GET 
 * Signature required: Yes

@@ -12,15 +12,19 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Acquire Latest Transaction Data](023deals)<br>
 * [Acquire K-Line Data](024kline)<br>
 
-**Trading API**
+**Account API**
 * [Inquire Account Info](031balance)<br>
+
+**Trading API**
 * [Place Limit Order](032limit_order)<br>
 * [Place Market Order](033market_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
-* [Acquire Unexecuted Order Detail](034pending)<br>
 * [Acquire Executed Order List](036finished)<br>
+* [Acquire Order Status](037order_detail)<br>
 * [Acquire Executed Order Detail](036finished)<br>
+* [Acquire User deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>
+
 
 ### WebSocket API Introduction
 * [API Invocation Description (**Must Read**)](041request_description)<br>

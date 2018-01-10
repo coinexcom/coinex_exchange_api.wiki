@@ -9,14 +9,17 @@
 * [Acquire Latest Transaction Data](023deals)<br>
 * [Acquire K-Line Data](024kline)<br>
 
-   **Trading API**
+**Account API**
 * [Inquire Account Info](031balance)<br>
+
+**Trading API**
 * [Place Limit Order](032limit_order)<br>
 * [Place Market Order](033market_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
-* [Acquire Unexecuted Order Detail](037pending_detail)<br>
 * [Acquire Executed Order List](036finished)<br>
-* [Acquire Executed Order Detail](038finished_detail)<br>
+* [Acquire Order Status](037order_detail)<br>
+* [Acquire Executed Order Detail](036finished)<br>
+* [Acquire User deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>
 
 ### WebSocket API Introduction
