@@ -20,7 +20,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Place Market Order](033market_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
 * [Acquire Executed Order List](036finished)<br>
-* [Acquire Order Status](037order_detail)<br>
+* [Acquire Order Status](037order_status)<br>
 * [Acquire Executed Order Detail](036finished)<br>
 * [Acquire User deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>

@@ -1,7 +1,7 @@
 
- # Acquire Unexecuted Order Detail
+ # Acquire Order Status 
 
-* Request description: Acquire unexecuted order details.
+* Request description: Acquire order status.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:
@@ -15,7 +15,7 @@
   | access_id | String | Yes |access_id|
   | id | Interger | Yes | order no |
   | market | String | Yes | See <API invocation description·market> |
-  | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  | tonce | Interger | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   
 * Return value description:
 
