@@ -33,7 +33,6 @@
 
 
   **Market API**
-* [Price API](047price)<br>
 * [Market Depth API](044depth)<br>
 * [Latest Transaction API](045deals)<br>
 * [K-Line Data API](046kline)<br>
