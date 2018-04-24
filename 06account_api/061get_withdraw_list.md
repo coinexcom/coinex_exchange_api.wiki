@@ -1,6 +1,6 @@
-# Inquire Withdraw List
+# Inquire Withdrawal List
 
-* Request description：Inquire withdraw list. 
+* Request description：Inquire withdrawal list. 
 * Request type: GET  
 * Signature required: Yes
 * Request Header:  
@@ -22,16 +22,16 @@
 
   | name | description |
   | :--- | :--- |
-  | coin_withdraw_id | coin withdraw id |
+  | coin_withdraw_id | coin withdrawal id |
   | create_time | create time |
-  | amount | withdraw amount |
-  | actual_amount | actual withdraw amount |
+  | amount | withdrawal amount |
+  | actual_amount | actual withdrawal amount |
   | tx_id | tx id |
-  | coin_address | withdraw address |
+  | coin_address | withdrawal address |
   | tx_free | tx free |
   | confirmations | confirmations |
   | coin_type | coin type |
-  | status | status of withraw |
+  | status | status of withrawal |
 
 * Example：
 

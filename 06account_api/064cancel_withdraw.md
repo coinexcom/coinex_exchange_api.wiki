@@ -1,6 +1,6 @@
-# Cancel Withdraw
+# Cancel Withdrawal
 
-* Request description：Cancel withdraw. 
+* Request description：Cancel withdrawal. 
 * Request type: DELETE
 * Signature required: Yes
 * Request Header:  

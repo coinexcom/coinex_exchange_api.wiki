@@ -1,6 +1,6 @@
-# Inquire Withdraw Info
+# Inquire Withdrawal Info
 
-* Request description：Inquire withdraw info. 
+* Request description：Inquire withdrawal info. 
 * Request type: GET
 * Signature required: Yes
 * Request Header:  
@@ -19,16 +19,16 @@
 
   | name | description |
   | :--- | :--- |
-  | coin_withdraw_id | coin withdraw id |
+  | coin_withdraw_id | coin withdrawal id |
   | create_time | create time |
-  | amount | withdraw amount |
+  | amount | withdrawal amount |
   | actual_amount | actual amount |
   | tx_id | tx id |
   | coin_address | coin address |
   | tx_free | tx free |
   | confirmations | confirmations |
   | coin_type | coin type |
-  | status | status of withdraw |
+  | status | status of withdrawal |
 
 * Example：
 

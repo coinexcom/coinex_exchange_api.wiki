@@ -1,6 +1,6 @@
-# Create Withdraw
+# Submit Withdrawal
 
-* Request description：Create a coin withdraw. 
+* Request description：Submit a withdrawal order. 
 * Request type: POST
 * Signature required: Yes
 * Request Header:  
@@ -16,22 +16,22 @@
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | coin_type | String | Yes | coin_type |
   | coin_address | String | Yes | Withdrawal address, which must be authorized. |
-  | actual_amount | String | Yes | Withdraw actual amount. |
+  | actual_amount | String | Yes | Withdrawal actual amount. |
 
 * Return value description:
 
   | name | description |
   | :--- | :--- |
-  | coin_withdraw_id | coin withdraw id |
+  | coin_withdraw_id | coin withdrawal id |
   | create_time | create time |
-  | amount | withdraw amount |
+  | amount | withdrawal amount |
   | actual_amount | actual amount |
   | tx_id | tx id |
   | coin_address | coin address |
   | tx_free | tx free |
   | confirmations | confirmations |
   | coin_type | coin type |
-  | status | status of withdraw |
+  | status | status of withdrawal |
 
 * Example：
 
