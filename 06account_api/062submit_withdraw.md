@@ -15,7 +15,7 @@
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | coin_type | String | Yes | coin_type |
-  | coin_address | String | Yes | Withdrawal address, which must be authorized. |
+  | coin_address | String | Yes | Withdrawal address, which must be authorized. For XMR/XMC, coin_address is  the concatenation of address and Payment_ID whith ":". For example, XXX:yyy. |
   | actual_amount | String | Yes | Withdrawal actual amount. |
 
 * Return value description:
