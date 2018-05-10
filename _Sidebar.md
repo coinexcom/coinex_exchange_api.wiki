@@ -10,11 +10,16 @@
 * [Acquire K-Line Data](024kline)<br>
 
 **Account API**
-* [Inquire Account Info](031balance)<br>
+* [Inquire Account Info](060balance)<br>
+* [Inquire Withdrawal List](061get_withdraw_list)<br>
+* [Submit A Withdrawal Order](062submit_withdraw)<br>
+* [Inquire Withdrawal Info](063get_withdraw)<br>
+* [Cancel Withdrawal](064cancel_withdraw)<br>
 
 **Trading API**
-* [Place Limit Order](032limit_order)<br>
-* [Place Market Order](033market_order)<br>
+* [Place Limit Order](031limit_order)<br>
+* [Place Market Order](032market_order)<br>
+* [Place IOC Order](033IOC_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
 * [Acquire Executed Order List](036finished)<br>
 * [Acquire Order Status](037order_status)<br>
