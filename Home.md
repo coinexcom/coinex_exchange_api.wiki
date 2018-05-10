@@ -22,7 +22,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
 * [Place Market Order](032market_order)<br>
-* [Place IOC Order](033limit_order)<br>
+* [Place IOC Order](033IOC_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
 * [Acquire Executed Order List](036finished)<br>
 * [Acquire Order Status](037order_status)<br>
