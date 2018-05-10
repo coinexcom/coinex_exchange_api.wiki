@@ -1,6 +1,6 @@
 # Submit Withdrawal
 
-* Request description：Submit a withdrawal order. 
+* Request description: Submit a withdrawal order. 
 * Request type: POST
 * Signature required: Yes
 * Request Header:  
@@ -8,15 +8,15 @@
 
 * Request Url:[https://api.coinex.com/v1/balance/coin/withdraw](https://api.coinex.com/v1/balance/coin/withdraw)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | coin_type | String | Yes | coin_type |
-  | coin_address | String | Yes | Withdrawal address, which must be authorized. For XMR/XMC, coin_address is  the concatenation of address and Payment_ID whith ":". For example, XXX:yyy. |
-  | actual_amount | String | Yes | Withdrawal actual amount. |
+  | coin_address | String | Yes | Withdrawal address, which must be authorized.  While withdrawing XMR or XMC, use ":" to put “address” and “payment_id” together and form "coin_address", e.g. XXXX:yyyy. |
+  | actual_amount | String | Yes | Withdrawal actual amount. Actual means the actual amount of coins arrived in account after deducting withdrawal fees. Check withdrawal fees: https://www.coinex.com/fees |
 
 * Return value description:
 
@@ -33,7 +33,7 @@
   | coin_type | coin type |
   | status | status of withdrawal |
 
-* Example：
+* Example: 
 
 ```
 # Request

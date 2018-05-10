@@ -6,7 +6,7 @@ Use & match the sorted parameters as follows:
 access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
 ```
 
-Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F：
+Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F: 
  
 ```
 access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F 

@@ -1,6 +1,6 @@
 # Inquire Account Info
 
-* Request description：Inquire account asset constructure. 
+* Request description: Inquire account asset constructure. 
 * Request type: GET  
 * Signature required: Yes
 * Request Header:  
@@ -8,7 +8,7 @@
 
 * Request Url:[https://api.coinex.com/v1/balance/](https://api.coinex.com/v1/balance/)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -22,7 +22,7 @@
   | frozen | frozen amount |
   | available | available amount |
 
-* Example：
+* Example: 
 
 ```
 # Request

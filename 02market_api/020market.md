@@ -5,7 +5,7 @@
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
   
-* Example：
+* Example: 
 
 ```
 # Request

@@ -7,7 +7,7 @@
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
 * Request Url:[https://api.coinex.com/v1/order/pending](https://api.coinex.com/v1/order/pending)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -31,11 +31,11 @@
   | id | Interger | Order No. |
   | maker\_fee\_rate | String | maker fee |
   | market | String | See <API invocation description·market>|
-  | order\_type | String | limit:limit order；<br>market:market order；|
+  | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
-  | status | String | not\_deal: unexecuted；<br>part\_deal: partly executed；<br>done: executed； |
+  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
-  | type | String | sell: sell order；<br>buy: buy order；| 
+  | type | String | sell: sell order;<br>buy: buy order;| 
 
 * Example:
 

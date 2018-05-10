@@ -1,6 +1,6 @@
 # Inquire Withdrawal Info
 
-* Request description：Inquire withdrawal info. 
+* Request description: Inquire withdrawal info. 
 * Request type: GET
 * Signature required: Yes
 * Request Header:  
@@ -8,7 +8,7 @@
 
 * Request Url:[https://api.coinex.com/v1/balance/coin/withdraw/{{int:coin_withdraw_id}}](https://api.coinex.com/v1/balance/coin/withdraw/)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -30,7 +30,7 @@
   | coin_type | coin type |
   | status | status of withdrawal |
 
-* Example：
+* Example: 
 
 ```
 # Request

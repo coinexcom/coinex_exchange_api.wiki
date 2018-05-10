@@ -11,13 +11,13 @@
 
 * Request Url:[https://api.coinex.com/v1/order/ioc](https://api.coinex.com/v1/order/ioc)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | market | String | Yes | See <API invocation description·market> |
-  | type | String | Yes | sell: sell order;<br>buy: buy order； |
+  | type | String | Yes | sell: sell order;<br>buy: buy order; |
   | amount | String | Yes | order amount, min. 0.001, accurate to 8 decimal places |
   | price | String | Yes | order amount, accurate to 8 decimal places |
   | source_id | String | no | user defines number and return |
@@ -39,11 +39,11 @@
   | market | String | See <API invocation description·market>|
   | order\_type | String | limit:limit order|
   | price | String | order price |
-  | status | String | cancel: unexecuted；<br>part\_deal: partly executed；<br>done: executed； |
+  | status | String | cancel: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
-  | type | String | sell: sell order；<br>buy: buy order；|
+  | type | String | sell: sell order;<br>buy: buy order;|
 
-* Example：
+* Example: 
 
 ```
 # Request
@@ -72,12 +72,12 @@ POST https://api.coinex.com/v1/order/limit
     "left": "0",                   # unexecuted amount
     "maker_fee_rate": "0.001",     # maker rate
     "market": "BTCBCH",            # market
-    "order_type": "limit",         # order type：limit: limit order；market: market order；
+    "order_type": "limit",         # order type: limit: limit order;market: market order;
     "price": "10",                 # order price
     "source_id": "123",            # user-defined no.
-    "status": "done",              # order status：cancel；done；part_deal；
+    "status": "done",              # order status: cancel;done;part_deal;
     "taker_fee_rate": "0.002",     # taker rate
-    "type": "sell"                 # order type：sell: sell；buy: buy；
+    "type": "sell"                 # order type: sell: sell;buy: buy;
   },
   "message": "Ok"
 }

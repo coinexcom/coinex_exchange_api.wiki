@@ -7,7 +7,7 @@
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
 * Request Url:[https://api.coinex.com/v1/order/user/deals](https://api.coinex.com/v1/order/deals？api/v1/order/user/deals?access_id=F0160AD40BAE4519A3836BFB057BD682&page=1&limit=1&market=btcbch)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -28,9 +28,9 @@
   | id | Interger | order no. |
   | price | String | order price |
   | role | String | order role |
-  | type | String | sell:sell；<br>buy:buy |
+  | type | String | sell:sell;<br>buy:buy |
 
-* Example：
+* Example: 
 
 ```
 # Request

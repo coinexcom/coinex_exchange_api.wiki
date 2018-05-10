@@ -1,19 +1,19 @@
 # API Invocation Instruction
 1. All requests based on the Https protocol should set the request header information Content-Type as:'application/json’. 
 2. All input and output data are in JSON format.
-3. Visit Root URL：https://api.coinex.com/v1 
+3. Visit Root URL: https://api.coinex.com/v1 
 4. Signature is required for trading API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
 5. Min. trading unit for all varieties: **0.001**
-6. Request header information must be declared：User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36
+6. Request header information must be declared: User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36
 
 
 ## Acquireaccess\_id/secret\_key
 
 Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquire access\_id/secret\_key in **Account Center** &gt; **API Key**.
 
-> access\_id：To mark identity of API invoker 
+> access\_id: To mark identity of API invoker 
 > 
-> secret\_key：Key to sign the request parameters 
+> secret\_key: Key to sign the request parameters 
 
 
 **Note: access\_id/secret\_key is equivalent to your account/password. For your asset security, please keep it safe and change it regularly. Once lost, please sign in to CoinEx for reset.**
@@ -24,7 +24,7 @@ Request parameters should include access\_id and all parameters need to be signe
 
 #### 1. Sort all parameters in alphabetic order.
 
-E.g. Relevant parameters of a request are as follows：
+E.g. Relevant parameters of a request are as follows: 
 
 _POST_:
 ```
@@ -69,7 +69,7 @@ Use & match the sorted parameters as follows:
 access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy
 ```
 
-Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F：
+Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F: 
  
 ```
 access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F 

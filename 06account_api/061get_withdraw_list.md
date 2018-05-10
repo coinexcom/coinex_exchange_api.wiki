@@ -1,6 +1,6 @@
 # Inquire Withdrawal List
 
-* Request description：Inquire withdrawal list. 
+* Request description: Inquire withdrawal list. 
 * Request type: GET  
 * Signature required: Yes
 * Request Header:  
@@ -8,7 +8,7 @@
 
 * Request Url:[https://api.coinex.com/v1/balance/coin/withdraw](https://api.coinex.com/v1/balance/coin/withdraw)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -31,9 +31,9 @@
   | tx_free | tx free |
   | confirmations | confirmations |
   | coin_type | coin type |
-  | status | status of withrawal |
+  | status | audit;<br>pass;<br>processing;<br>confirming;<br>not\_pass;<br>cancel;<br>finish;<br>fail; |
 
-* Example：
+* Example: 
 
 ```
 # Request

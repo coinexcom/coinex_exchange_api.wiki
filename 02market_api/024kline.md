@@ -4,15 +4,15 @@
 * Request type: GET
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/kline](https://api.coinex.com/v1/market/kline)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
   | limit | Integer | No | Less than or equal to 1000 |
-  | type | String | Yes | 1min:1min；<br>3min:3min；<br>5min:5min;<br>15min:15min；<br>30min:30min；<br>1hour:1hour；<br>2hour:2hour；<br>4hour:4hour；<br>6hour:6hour；<br>12hour:12hour；<br>1day:1day；<br>3day:3day；<br>1week:1week； |
+  | type | String | Yes | 1min:1min;<br>3min:3min;<br>5min:5min;<br>15min:15min;<br>30min:30min;<br>1hour:1hour;<br>2hour:2hour;<br>4hour:4hour;<br>6hour:6hour;<br>12hour:12hour;<br>1day:1day;<br>3day:3day;<br>1week:1week; |
 
-* Return value description：
+* Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
@@ -23,7 +23,7 @@
   | data\[0\]\[4\] | String | Lowest price |
   | data\[0\]\[5\] | String | Volume |
 
-* Example：
+* Example: 
 
 ```
 # Request

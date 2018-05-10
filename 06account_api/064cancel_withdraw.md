@@ -1,6 +1,6 @@
 # Cancel Withdrawal
 
-* Request description：Cancel withdrawal. 
+* Request description: Cancel withdrawal. 
 * Request type: DELETE
 * Signature required: Yes
 * Request Header:  
@@ -8,20 +8,14 @@
 
 * Request Url:[https://api.coinex.com/v1/balance/coin/withdraw/{{int:coin_withdraw_id}}](https://api.coinex.com/v1/balance/coin/withdraw/)
 
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
-* Return value description:
-
-  | name | description |
-  | :--- | :--- |
-  |  |  |
-
-* Example：
+* Example: 
 
 ```
 # Request

@@ -4,13 +4,13 @@
 * Request type: GET 
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/ticker?market=BTCBCH](https://api.coinex.com/v1/market/ticker?market=BTCBCH)  
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
 
-* Return value description：
+* Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
@@ -22,7 +22,7 @@
   | sell | String | sell 1 |
   | vol | String | 24H volume |
 
-* Example：
+* Example: 
 
 ```
 # Request
@@ -50,10 +50,10 @@ GET https://api.coinex.com/v1/market/ticker?market=btcbch
 * Request type: GET 
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/ticker/all](https://api.coinex.com/v1/market/ticker/all)  
-* Request parameter：
+* Request parameter: 
   None
   
-* Return value description：
+* Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ GET https://api.coinex.com/v1/market/ticker?market=btcbch
   | sell | String | sell 1 |
   | vol | String | 24H volumn |
 
-* Example：
+* Example: 
 
 ```
 # Request

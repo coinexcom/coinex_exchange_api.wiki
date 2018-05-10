@@ -7,7 +7,7 @@
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methods in <API invocation instruction>)
 * Request Url:[https://api.coinex.com/v1/order/market](https://api.coinex.com/v1/order/market)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -31,11 +31,11 @@
   | id | Interger | Order No. |
   | maker\_fee\_rate | String | maker fee |
   | market | String | See <API invocation description·market>|
-  | order\_type | String | limit:limit order；<br>market:market order；|
+  | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
-  | status | String | not\_deal: unexecuted；<br>part\_deal: partly executed；<br>done: executed； |
+  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
-  | type | String | sell: sell order；<br>buy: buy order；|
+  | type | String | sell: sell order;<br>buy: buy order;|
 
 * Example:
 
@@ -64,12 +64,12 @@ POST https://api.coinex.com/v1/order/market
     "left": "0",                   # unexecuted amount
     "maker_fee_rate": "0.001",     # maker rate
     "market": "BTCBCH",            # market
-    "order_type": "market",        # order type：limit: limit order；market: market order；
+    "order_type": "market",        # order type: limit: limit order;market: market order;
     "price": "7000",               # order price
     "source_id": "123",            # user-defined no.
-    "status": "done",              # order status：done:executed；part_deal:partly executed；not_deal:unexecuted；
+    "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
     "taker_fee_rate": "0.002",     # taker rate
-    "type": "sell"                 # order type：sell: sell；buy: buy；
+    "type": "sell"                 # order type: sell: sell;buy: buy;
   },
   "message": "Ok"
 }

@@ -7,7 +7,7 @@
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
 * Request Url:[https://api.coinex.com/v1/order/finished/\{{id}}](https://api.coinex.com/v1/order/finished/300021)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
@@ -30,7 +30,7 @@
   | price | String | order price |
   | role | String | order role |
 
-* Example：
+* Example: 
 
 ```
 # Request

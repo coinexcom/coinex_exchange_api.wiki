@@ -4,14 +4,14 @@
 * Request type: GET
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/deals](https://api.coinex.com/v1/market/deals)
-* Request parameter：
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
   | last\_id | Interger | No | Transaction history id, send 0 to draw from the latest record.|
 
-* Return value description：
+* Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
@@ -20,9 +20,9 @@
   | date\_ms | Interger | Transaction time\(ms\) |
   | amount | String | Transaction amount |
   | price | String | Transaction price |
-  | type | String | buy；<br>sell；|
+  | type | String | buy;<br>sell;|
 
-* Example：
+* Example: 
 
 ```
 # Request
@@ -37,7 +37,7 @@ GET https://api.coinex.com/v1/market/deals?market=BTCBCH&last_id=2
       "date_ms": 1494214689067, # Transaction time(ms)
       "id": 5,                  # Transaction No
       "price": "10.00",       # Transaction price
-      "type": "buy"             # Transaction type：buy, sell
+      "type": "buy"             # Transaction type: buy, sell
     }
   ],
   "message": "Ok"

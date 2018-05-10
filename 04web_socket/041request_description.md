@@ -1,13 +1,13 @@
 ## Invocation Instruction
 
-* Link address for WebSocket：wss://socket.coinex.com/
+* Link address for WebSocket: wss://socket.coinex.com/
 * API usage is based on plans in Websocket Protocol [JSON RPC](http://json-rpc.org/wiki/specification). Previous subscription will be cancelled if repeated subscription is made for data of the same kind.
 
 ## market field list
 
 [https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
 
-## Request parameter description：
+## Request parameter description: 
 
 * method: methos, String.
 * params: parameter, Array.
