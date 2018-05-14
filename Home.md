@@ -16,7 +16,6 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Inquire Account Info](060balance)<br>
 * [Inquire Withdraw List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
-* [Inquire Withdraw Info](063get_withdraw)<br>
 * [Cancel Withdraw](064cancel_withdraw)<br>
 
 **Trading API**

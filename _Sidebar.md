@@ -13,7 +13,6 @@
 * [Inquire Account Info](060balance)<br>
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
-* [Inquire Withdrawal Info](063get_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
 
 **Trading API**

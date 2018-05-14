@@ -14,7 +14,8 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
-  | coin_type | String | Yes | Coin type, like: BCH |
+  | coin_type | String | No | Coin type, e.g. BCH.  Filter its withdrawal list when the parameter is passed. |
+  | coin_withdraw_id | Integer | No | Coin withdrawal id.  Search its withdrawal record when the parameter is passed. |
   | page | Interger | No | Page, start from 1 |
   | Limit | Interger | No | Amount per page(1-100) |
 
