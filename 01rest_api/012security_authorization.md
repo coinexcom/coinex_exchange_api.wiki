@@ -5,8 +5,7 @@
 4. Signature is required for trading API related interfaces. The signature data is placed in the authorization header of the HTTP header and authorization is the signature result string. No signature is required for market API related interfaces.
 5. Min. trading unit for all varieties: **0.001**
 6. Request header information must be declared: User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36
-
-7.Each IP can only submit 10 request at most when using API
+7. Each IP can only submit 10 request at most when using API
 
 
 ## Acquireaccess\_id/secret\_key
