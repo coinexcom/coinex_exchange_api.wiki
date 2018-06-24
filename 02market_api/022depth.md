@@ -10,7 +10,7 @@
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
   | merge | String | Yes | '0', '0.1', '0.01', '0.001', '0.0001', '0.00001', '0.000001', '0.0000001', '0.00000001 |
-  | limit | Interger | No\(Default100\) | Return amount，range: 5/10/20 |  
+  | limit | Interger | No\(Default20\) | Return amount，range: 5/10/20 |  
 
 
 * Return value description: 
@@ -28,7 +28,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/market/depth?market=btcbch&limit=1&merge=0
+GET https://api.coinex.com/v1/market/depth?market=btcbch&limit=5&merge=0
 # Response
 {
   "code": 0,
