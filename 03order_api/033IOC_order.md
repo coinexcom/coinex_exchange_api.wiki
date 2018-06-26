@@ -47,7 +47,7 @@
 
 ```
 # Request
-POST https://api.coinex.com/v1/order/limit
+POST https://api.coinex.com/v1/order/ioc
 # Request.Body
 {
   "access_id":" BFFA64957AA240F6BBEA26F4E07EC0D9",
