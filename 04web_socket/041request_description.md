@@ -9,7 +9,7 @@
 
 ## Request parameter description: 
 
-* method: methos, String.
+* method: method, String.
 * params: parameter, Array.
 * id: Request id, Integer.
 
