@@ -71,6 +71,7 @@ See request count and merge constraint here [Acquire market depth](022depth)
       "asks": [             #Depth of Sell
         [
           "12.94",          #Sell out price
+          "0.1524"          #Sell out count
         ]
       ]
     }
