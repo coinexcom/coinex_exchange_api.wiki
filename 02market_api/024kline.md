@@ -38,7 +38,9 @@ GET https://api.coinex.com/v1/market/kline?market=btcbch&type=1min
       "10.0",   # Closing
       "10.0",   # Highest
       "10.0",   # Lowest
-      "0"       # Volume
+      "10",     # Volume
+      "100",    # amount
+      "BCHUSDT", # market
     ]
   ],
   "message": "Ok"
