@@ -16,6 +16,7 @@
   | :--- | :--- | :--- |
   | date | String | server time when returning |
   | buy | String | buy 1 |
+  | open | String | 24H open price |
   | high | String | 24H highest price |
   | last | String | latest price |
   | low | String | 24H lowest price |
@@ -31,14 +32,15 @@ GET https://api.coinex.com/v1/market/ticker?market=btcbch
 {
   "code": 0,
   "data": {
-    "date": 1494310546, # server time when returning
+    "date": 1494310546,  # server time when returning
     "ticker": {
-      "buy": "10.00", # buy 1
+      "buy": "10.00",    # buy 1
+      "open": "10",      # highest price
       "high": "10",      # highest price
-      "last": "10.00",# latest price 
+      "last": "10.00",   # latest price 
       "low": "10",       # lowest price
-      "sell": "10.00",# sell 1
-      "vol": "110"        # 24H volume
+      "sell": "10.00",   # sell 1
+      "vol": "110"       # 24H volume
     }
   },
   "message": "Ok"
@@ -78,6 +80,7 @@ GET https://api.coinex.com/v1/market/ticker/all
         "ticker": {
             "BTCBCH": {
                 "buy": "0.222",
+                "open": "0.2322211",
                 "high": "0.2322211",
                 "last": "0.2322211",
                 "low": "0.222",
@@ -86,6 +89,7 @@ GET https://api.coinex.com/v1/market/ticker/all
             },
             "DASHBCH": {
                 "buy": "0.59716345",
+                "open": "0",
                 "high": "0",
                 "last": "0.62400681",
                 "low": "0",
@@ -94,6 +98,7 @@ GET https://api.coinex.com/v1/market/ticker/all
             },
             "ETHBCH": {
                 "buy": "0.38971579",
+                "open": "0",
                 "high": "0",
                 "last": "0.4162151",
                 "low": "0",
@@ -102,6 +107,7 @@ GET https://api.coinex.com/v1/market/ticker/all
             },
             "LTCBCH": {
                 "buy": "0.17938942",
+                "open": "0.18917566",
                 "high": "0.18917566",
                 "last": "0.18917566",
                 "low": "0.18917566",
@@ -110,6 +116,7 @@ GET https://api.coinex.com/v1/market/ticker/all
             },
             "ZECBCH": {
                 "buy": "0.2599809",
+                "open": "0.28888065",
                 "high": "0.28888065",
                 "last": "0.28888065",
                 "low": "0.28888065",
@@ -121,5 +128,3 @@ GET https://api.coinex.com/v1/market/ticker/all
     "message": "Ok"
 }
 ```
-
-
