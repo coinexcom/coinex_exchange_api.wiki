@@ -7,6 +7,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Code Error Description](013error_code)<br>
 
 **Market API**
+* [Acquire Market List](020market)<br>
 * [Acquire Market Statistics](021ticker)<br>
 * [Acquire Market Depth](022depth)<br>
 * [Acquire Latest Transaction Data](023deals)<br>
