@@ -15,14 +15,14 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | date | String | server time when returning |
+  | last | String | latest price |
   | buy | String | buy 1 |
   | buy_amount | String | buy 1 amount|
-  | open | String | 24H open price |
-  | high | String | 24H highest price |
-  | last | String | latest price |
-  | low | String | 24H lowest price |
   | sell | String | sell 1 |
   | sell_amount | String | sell 1 amount|
+  | open | String | 24H open price |
+  | high | String | 24H highest price |
+  | low | String | 24H lowest price |
   | vol | String | 24H volume |
 
 * Example: 
