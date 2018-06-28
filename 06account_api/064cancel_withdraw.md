@@ -4,7 +4,7 @@
 * Request type: DELETE
 * Signature required: Yes
 * Request Header:  
-  authorization:"xxxx"(32-digit capital letters, see generating method in <API invocation instruction>)
+  authorization:"xxxx"(32-digit capital letters, see generating method in \<API invocation instruction\>)
 
 * Request Url:[https://api.coinex.com/v1/balance/coin/withdraw](https://api.coinex.com/v1/balance/coin/withdraw)
 

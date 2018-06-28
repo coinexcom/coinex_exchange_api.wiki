@@ -4,7 +4,7 @@
 * Request type: DELETE
 * Signature required: Yes
 * Request Header:
-  authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
+  authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
 * Request Url:[https://api.coinex.com/v1/order/pending](https://api.coinex.com/v1/order/pending?id=123&market=BTCBCH&tonce=1513746038205&access_id=BFFA64957AA240F6BBEA26F4E07EC0D9
 )
 * Request parameter: 

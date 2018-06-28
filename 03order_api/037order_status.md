@@ -6,7 +6,7 @@
 * Signature required: Yes
 * Request Header:
   <br>
-  authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
+  authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
 * Request Url:[https://api.coinex.com/v1/order/](https://api.coinex.com/v1/order/?id=300021&access_id=F0160AD40BAE4519A3836BFB057BD682&market=btcbch)
 * Request parameter: 
 

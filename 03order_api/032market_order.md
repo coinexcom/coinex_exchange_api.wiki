@@ -5,7 +5,7 @@
 * Signature required: Yes
 * Request Header: 
   <br>
-  authorization:"xxxx" (32-digit capital letters, see generating methods in <API invocation instruction>)
+  authorization:"xxxx" (32-digit capital letters, see generating methods in \<API invocation instruction\>)
 * Request Url:[https://api.coinex.com/v1/order/market](https://api.coinex.com/v1/order/market)
 * Request parameter: 
 

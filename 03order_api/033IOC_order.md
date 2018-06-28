@@ -7,7 +7,7 @@
 
 * Request Header: 
 
-  authorization:"xxxx" (32-digit capital letters, see generating methos in <API invocation instruction>)
+  authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
 
 * Request Url:[https://api.coinex.com/v1/order/ioc](https://api.coinex.com/v1/order/ioc)
 
