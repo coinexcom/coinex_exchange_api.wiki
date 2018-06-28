@@ -3,7 +3,7 @@
 * Request description: Acquire real-time market data
 * Request type: GET 
 * Signature required: No
-* Request Url:[https://api.coinex.com/v1/market/ticker?market=BTCBCH](https://api.coinex.com/v1/market/ticker?market=BTCBCH)  
+* Request Url: [https://api.coinex.com/v1/market/ticker?market=BTCBCH](https://api.coinex.com/v1/market/ticker?market=BTCBCH)  
 * Request parameter: 
 
   | name | type | required | description |
