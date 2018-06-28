@@ -40,6 +40,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [System Time](049time)<br>
 
 **Market API**
+* [Market Status API](053state)<br>
 * [Market Depth API](044depth)<br>
 * [Latest Transaction API](045deals)<br>
 * [K-Line Data API](046kline)<br>
