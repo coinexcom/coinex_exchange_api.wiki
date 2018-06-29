@@ -1,4 +1,4 @@
-# Submit Withdrawal
+# Submit Withdrawal Order
 
 * Request description: Submit a withdrawal order. 
 * Request type: POST
