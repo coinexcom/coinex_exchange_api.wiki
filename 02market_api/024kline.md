@@ -22,6 +22,8 @@
   | data\[0\]\[3\] | String | Highest price |
   | data\[0\]\[4\] | String | Lowest price |
   | data\[0\]\[5\] | String | Volume |
+  | data\[0\]\[6\] | String | Amount |
+  | data\[0\]\[7\] | String | Market |
 
 * Example: 
 

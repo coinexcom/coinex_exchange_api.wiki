@@ -3,6 +3,9 @@
 * Request description: Acquire mining difficulty
 * Request type: GET 
 * Signature required: Yes
+* Request Header:
+  <br>
+  authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
 * Request Url:[https://api.coinex.com/v1/order/mining/difficulty](https://api.coinex.com/v1/order/mining/difficulty) 
 
 * Return value description: 
