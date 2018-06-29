@@ -9,7 +9,7 @@
 
 ## Acquireaccess\_id/secret\_key
 
-Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquire access\_id/secret\_key in **Account Center** &gt; **API Key**.
+Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquire access\_id/secret\_key in **Account** &gt; **API**.
 
 > access\_id: To mark identity of API invoker 
 > 
