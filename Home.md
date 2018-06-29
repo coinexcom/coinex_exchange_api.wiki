@@ -29,6 +29,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Acquire Executed Order Detail](036finished)<br>
 * [Acquire User deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>
+* [Mining Difficulty](0310mining_difficulty)<br>
 
 
 ### WebSocket API Introduction
