@@ -2,8 +2,16 @@
 
 * Request description: Acquire mining difficulty
 * Request type: GET 
-* Signature required: No
-* Request Url:[https://api.coinex.com/v1/order/mining/difficulty](https://api.coinex.com/v1/order/mining/difficulty)  
+* Signature required: Yes
+* Request Url:[https://api.coinex.com/v1/order/mining/difficulty](https://api.coinex.com/v1/order/mining/difficulty) 
+
+* Return value description: 
+
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | difficulty | String | Mining difficulty (CET/Hour) |
+  | prediction | String | EST. hourly mining yield to distribute |
+  
 * Example: 
 
 ```
@@ -13,7 +21,8 @@ GET https://api.coinex.com/v1/order/mining/difficulty
 {
   "code": 0,
   "data": {
-    "mining_difficulty": "50000"
+    "difficulty": "50000",
+    "prediction": "0"
   },
   "message": "Ok"
 }
