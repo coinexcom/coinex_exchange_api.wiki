@@ -25,7 +25,7 @@
   | create_time | Interger |executed time|
   | deal_money | String |executed value|
   | fee | String | transaction fee |
-  | id | Interger | order no. |
+  | id | Interger | executed id |
   | price | String | order price |
   | role | String | order role |
   | type | String | sell:sell;<br>buy:buy |
@@ -48,7 +48,7 @@ GET https://api.coinex.com/v1/order/user/deals?access_id=F0160AD40BAE4519A3836BF
         "create_time": 1496799439,   # executed time 
         "deal_money": "7240.6398",   # executed value
         "fee": "0.008196",           # transaction fee
-        "id": 1012977,               # order no.
+        "id": 1012977,               # executed id
         "price": "10.9",             # order price
         "role": "taker"              # order role
         "type": "sell"               # order type
