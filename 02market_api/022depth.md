@@ -1,6 +1,6 @@
 # Acquire Market Depth
 
-* Request description: Acquire buy/sell statistics，return up to 100
+* Request description: Acquire buy/sell statistics，return up to 20
 * Request type: GET
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/market/depth ](https://api.coinex.com/v1/market/depth)

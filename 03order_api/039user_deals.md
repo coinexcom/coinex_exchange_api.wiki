@@ -6,7 +6,7 @@
 * Request Header:
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
-* Request Url:[https://api.coinex.com/v1/order/user/deals](https://api.coinex.com/v1/order/deals？api/v1/order/user/deals?access_id=F0160AD40BAE4519A3836BFB057BD682&page=1&limit=1&market=btcbch)
+* Request Url:[https://api.coinex.com/v1/order/user/deals](https://api.coinex.com/v1/order/user/deals?access_id=F0160AD40BAE4519A3836BFB057BD682&page=1&limit=1&market=btcbch)
 * Request parameter: 
 
   | name | type | required | description |
@@ -25,7 +25,9 @@
   | create_time | Interger |executed time|
   | deal_money | String |executed value|
   | fee | String | transaction fee |
+  | fee_asset | String | transaction fee asset |
   | id | Interger | executed id |
+  | order_id | Interger | order no. |
   | price | String | order price |
   | role | String | order role |
   | type | String | sell:sell;<br>buy:buy |
@@ -47,8 +49,10 @@ GET https://api.coinex.com/v1/order/user/deals?access_id=F0160AD40BAE4519A3836BF
         "amount": "0.622",           # executed amount
         "create_time": 1496799439,   # executed time 
         "deal_money": "7240.6398",   # executed value
-        "fee": "0.008196",           # transaction fee
+        "fee": "0.008196",           # transaction fee 
+        "fee_asset": "CET",          # transaction fee asset
         "id": 1012977,               # executed id
+        "order_id": 12977,           # order no.
         "price": "10.9",             # order price
         "role": "taker"              # order role
         "type": "sell"               # order type
