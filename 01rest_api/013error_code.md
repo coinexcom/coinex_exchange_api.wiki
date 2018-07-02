@@ -7,7 +7,7 @@
 | 2 | Parameter error |
 | 25 | Signature error |
 | 107 | Insufficient balance |
-| 227 | Insufficient balance |
+| 227 | tonce check error, correct tonce should be within one minute of the current time |
 | 600 | Order number does not exist |
 | 601 | Other user's order |
 | 602 | Below min. buy/sell limit |
