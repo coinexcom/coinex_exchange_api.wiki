@@ -1,4 +1,4 @@
-# Cancel Order List
+# Cancel Order
 
 * Request description: Cancel unexecuted order. 
 * Request type: DELETE

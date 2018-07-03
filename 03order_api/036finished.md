@@ -1,4 +1,4 @@
-# Acquire Finished Order List
+# Acquire Executed Order List
 
 * Request description: Acquire executed order list, including datas in last 2 days.
 * Request type: GET 

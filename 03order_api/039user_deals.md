@@ -1,6 +1,6 @@
 
-# Acquire User Deal History
-* Request description: Acquire user order history.
+# Acquire User Deals
+* Request description: Acquire user deals.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

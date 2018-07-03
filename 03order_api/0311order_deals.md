@@ -1,6 +1,6 @@
 
-# Acquire Order Deal History
-* Request description: Acquire order deal history.
+# Acquire Executed Order Detail
+* Request description: Acquire Executed Order Detail.
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

@@ -1,6 +1,6 @@
-# Acquire Unfinished Order List
+# Acquire Unexecuted Order List
 
-* Request description: Acquire unfinished order list. 
+* Request description: Acquire Unexecuted Order List. 
 * Request type: GET 
 * Signature required: Yes
 * Request Header:

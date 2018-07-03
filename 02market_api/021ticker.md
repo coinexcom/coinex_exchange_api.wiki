@@ -1,4 +1,4 @@
-# Acquire Market Data
+# Acquire Market Statistics
 
 * Request description: Acquire real-time market data
 * Request type: GET 
