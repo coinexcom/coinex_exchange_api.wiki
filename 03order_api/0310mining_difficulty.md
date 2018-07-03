@@ -14,6 +14,7 @@
   | :--- | :--- | :--- |
   | difficulty | String | Mining difficulty (CET/Hour) |
   | prediction | String | EST. hourly mining yield to distribute |
+  | update_time | Interger | Update time |
   
 * Example: 
 
@@ -25,7 +26,8 @@ GET https://api.coinex.com/v1/order/mining/difficulty
   "code": 0,
   "data": {
     "difficulty": "50000",
-    "prediction": "0"
+    "prediction": "0",
+    "update_time": 1530629026
   },
   "message": "Ok"
 }
