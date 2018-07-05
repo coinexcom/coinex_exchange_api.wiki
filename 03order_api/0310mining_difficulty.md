@@ -14,7 +14,7 @@
   | :--- | :--- | :--- |
   | difficulty | String | Mining difficulty (CET/Hour) |
   | prediction | String | EST. hourly mining yield to distribute |
-  | update_time | Interger | Update time |
+  | update_time | Interger | The time for an update on parameter "prediction"|
   
 * Example: 
 
