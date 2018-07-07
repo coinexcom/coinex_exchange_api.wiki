@@ -5,7 +5,10 @@
 | 0 | Success |
 | 1 | Error |
 | 2 | Parameter error |
+| 3 | Internal error |
 | 25 | Signature error |
+| 35 | Service unavailable |
+| 36 | Service timeout |
 | 107 | Insufficient balance |
 | 227 | tonce check error, correct tonce should be within one minute of the current time |
 | 600 | Order number does not exist |
