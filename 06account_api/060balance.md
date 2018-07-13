@@ -6,7 +6,7 @@
 * Request Header:  
   authorization:"xxxx"(32-digit capital letters, see generating method in \<API invocation instruction\>)
 
-* Request Url:[https://api.coinex.com/v1/balance/](https://api.coinex.com/v1/balance/)
+* Request Url:[https://api.coinex.com/v1/balance/info](https://api.coinex.com/v1/balance/info)
 
 * Request parameter: 
 
@@ -26,7 +26,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/balance/?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
+GET https://api.coinex.com/v1/balance/info?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
 # Response
 {
  "code": 0,
