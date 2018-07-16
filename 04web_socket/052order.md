@@ -10,6 +10,7 @@
   "method":"order.query",
   "params":[
     "BTCBCH",  # market
+    0,         # side, 0 no limit, 1 sell, 2 buy
     0,         # ofsset
     10         # limit
     ],
@@ -46,54 +47,8 @@
   },
   "id": 15
  }
+ ```
  
- 
-#Request
-{
-  "method":"order.history",
-  "params":[
-    "BTCBCH",  # market
-    0,         # side，0 for unlimited，1 for sell，2 for buy,\
-    0,         # start time，0 for unlimited，Integer
-    0,         # end time，0 for unlimited, Integer
-    0,         # offset，Integer
-    10         # limit，Integer
-    ],
-  "id":15
-}
-
-#Response
-{
-  "error": null, 
-  "result": {
-    "limit": 10,
-    "offset": 0,
-    "records": [
-      {
-        "amount": "1",
-        "ctime":1513735851.478356,     # create time
-        "deal_fee": "0.0001",
-        "deal_money": "3.04",
-        "deal_stock": "0.03", 
-        "ftime":1513735851.478356,     # finish time
-        "id": 51880,
-        "maker_fee": "0",
-        "market": "BTCBCH",
-        "price": "9",
-        "side": 2,                    # 1 sell, 2 buy.
-        "source": "api.v1",
-        "taker_fee": "0.001", 
-        "type": 1,                    # 1 limit order, 2 market order.
-        "user":5,                     # user id
-      }
-    ]
-  },
-  "id": 15
- }
-
-```
-
-
 * #### Subscribe Order
 
 ```
