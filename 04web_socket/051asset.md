@@ -8,7 +8,7 @@
 #Request
 {
   "method":"asset.query",
-  "params":["BCH","BTC"], # asset list, null for inquire all
+  "params":["BCH","BTC"], # asset list, empty for inquire all
   "id":15
 }
 
