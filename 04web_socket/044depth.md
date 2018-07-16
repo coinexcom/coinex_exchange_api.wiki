@@ -1,6 +1,6 @@
 ## Market depth API
 
-* #### Acquire market depth
+* #### Acquire market depth,Not support mulit-market in websocket subscription.
 
 See request count and merge constraint here [Acquire market depth](022depth)
 
