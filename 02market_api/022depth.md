@@ -18,6 +18,7 @@
   | name | type | description |
   | :--- | :--- | :--- | 
   | last | String | Last price |
+  | time | Long | Updated time of Depth |
   | asks | Array | Seller depth |
   | asks\[0\]\[0\] | String | Order price |
   | asks\[0\]\[1\] | String | Order amount |
@@ -35,6 +36,7 @@ GET https://api.coinex.com/v1/market/depth?market=btcbch&limit=5&merge=0
   "code": 0,
   "data": {
     "last": "10.00",
+    "time": 1539764050033,
     "asks": [      # Sell Depth
       [
         "10.00",   # Order price
