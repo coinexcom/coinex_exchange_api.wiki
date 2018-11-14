@@ -1,4 +1,4 @@
-# Inquire Deposit Info
+# Inquire Deposit List 
 
 * Request description: Inquire deposit history 
 * Request type: GET  
