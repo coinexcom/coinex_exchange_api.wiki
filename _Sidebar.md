@@ -14,6 +14,7 @@
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
+* [Inquire Deposit List](065get_deposit_list)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
