@@ -42,7 +42,7 @@
 {
   "method":"state.subscribe",
   "params":[
-    "ETHUSDT",               #1.null for subscribe all, market: See<API invocation description·market> 
+    "ETHUSDT",               #1.empty for subscribe all, market: See<API invocation description·market> 
   ],
   "id":15
 }
