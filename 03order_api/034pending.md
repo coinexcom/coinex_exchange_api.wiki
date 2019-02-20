@@ -3,6 +3,7 @@
 * Request description: Acquire Unexecuted Order List. 
 * Request type: GET 
 * Signature required: Yes
+* Rate limit: 100/10s
 * Request Header:
   <br>
   authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
