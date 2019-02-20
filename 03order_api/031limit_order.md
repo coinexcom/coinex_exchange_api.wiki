@@ -3,6 +3,7 @@
 * Request description:place limit order. 
 * Request type: POST 
 * Signature required: Yes
+* Rate limit: 200/10s
 * Request Header: 
   
   authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
