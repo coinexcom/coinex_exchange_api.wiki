@@ -6,7 +6,7 @@
 5. Request header information must be declared: User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36
 6. **Rate limit: Please refer to the specific instruction of each interface. The general speed limit of  the sockets is 200 times per 10 second per IP (for Trading and Account API); no limit on Market API**
 
-## Acquire access\_id/secret\_key
+## Acquire access\_id and secret\_key
 
 Sign in to [CoinEx](https://www.coinex.com) before invoking API and get Acquire access\_id/secret\_key in **Account** &gt; **API**.
 
