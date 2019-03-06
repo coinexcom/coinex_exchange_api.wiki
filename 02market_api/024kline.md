@@ -3,7 +3,7 @@
 * Request description: Acquire k-line data for specified period, including latest 1000 datas
 * Request type: GET
 * Signature required: No
-* Request Url:[https://api.coinex.com/v1/market/kline?market=BCHBTC](https://api.coinex.com/v1/market/kline?market=BCHBTC)
+* Request Url:[https://api.coinex.com/v1/market/kline?market=BCHBTC&type=1min](https://api.coinex.com/v1/market/kline?market=BCHBTC&type=1min)
 * Request parameter: 
 
   | name | type | required | description |
