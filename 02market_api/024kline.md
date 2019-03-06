@@ -3,7 +3,7 @@
 * Request description: Acquire k-line data for specified period, including latest 1000 datas
 * Request type: GET
 * Signature required: No
-* Request Url:[https://api.coinex.com/v1/market/kline](https://api.coinex.com/v1/market/kline)
+* Request Url:[https://api.coinex.com/v1/market/kline?market=BCHBTC](https://api.coinex.com/v1/market/kline?market=BCHBTC)
 * Request parameter: 
 
   | name | type | required | description |
@@ -16,7 +16,7 @@
 
   | name | type | description |
   | :--- | :--- | :--- |
-  | data\[0\]\[0\] | Interger | Time |
+  | data\[0\]\[0\] | Integer | Time |
   | data\[0\]\[1\] | String | Opening price |
   | data\[0\]\[2\] | String | Closing price |
   | data\[0\]\[3\] | String | Highest price |
@@ -29,7 +29,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/market/kline?market=btcbch&type=1min
+GET https://api.coinex.com/v1/market/kline?market=bchbtc&type=1min
 # Response
 {
   "code": 0,
@@ -42,7 +42,7 @@ GET https://api.coinex.com/v1/market/kline?market=btcbch&type=1min
       "10.0",   # Lowest
       "10",     # Volume
       "100",    # amount
-      "BCHUSDT", # market
+      "BCHBTC", # market
     ]
   ],
   "message": "Ok"
