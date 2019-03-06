@@ -3,7 +3,7 @@
 * Request description: Acquire real-time market data
 * Request type: GET 
 * Signature required: No
-* Request Url: [https://api.coinex.com/v1/market/ticker?market=BTCBCH](https://api.coinex.com/v1/market/ticker?market=BTCBCH)  
+* Request Url: [https://api.coinex.com/v1/market/ticker?market=BCHBTC](https://api.coinex.com/v1/market/ticker?market=BCHBTC)  
 * Request parameter: 
 
   | name | type | required | description |
@@ -29,7 +29,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/market/ticker?market=btcbch
+GET https://api.coinex.com/v1/market/ticker?market=bchbtc
 # Response
 {
   "code": 0,
@@ -84,7 +84,7 @@ GET https://api.coinex.com/v1/market/ticker/all
     "data": {
         "date": 1513865441609,
         "ticker": {
-            "BTCBCH": {
+            "BCHBTC": {
                 "buy": "0.222",
                 "buy_amount": "0.1",
                 "open": "0.2322211",
