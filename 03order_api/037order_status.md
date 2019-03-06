@@ -34,7 +34,7 @@
   | market | String | See <API invocation description·market>|
   | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
-  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed;<br>To guarantee server performance, all cancelled unexecuted orders will be deleted. |
+  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed;<br>cancel: cancelled;</br>To guarantee server performance, all cancelled unexecuted orders will be deleted. |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
 
