@@ -3,7 +3,7 @@
 * Request description: Acquire latest transaction data，return up to 1000
 * Request type: GET
 * Signature required: No
-* Request Url:[https://api.coinex.com/v1/market/deals?market=BCHBTC](https://api.coinex.com/v1/market/deals?type=BCHBTC)
+* Request Url:[https://api.coinex.com/v1/market/deals?market=BCHBTC](https://api.coinex.com/v1/market/deals?market=BCHBTC)
 * Request parameter: 
 
   | name | type | required | description |
