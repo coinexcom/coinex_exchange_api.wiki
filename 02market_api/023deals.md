@@ -3,21 +3,21 @@
 * Request description: Acquire latest transaction data，return up to 1000
 * Request type: GET
 * Signature required: No
-* Request Url:[https://api.coinex.com/v1/market/deals](https://api.coinex.com/v1/market/deals)
+* Request Url:[https://api.coinex.com/v1/market/deals?market=BCHBTC](https://api.coinex.com/v1/market/deals?type=BCHBTC)
 * Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
-  | last\_id | Interger | No | Transaction history id, send 0 to draw from the latest record.|
+  | last\_id | Integer | No | Transaction history id, send 0 to draw from the latest record.|
 
 * Return value description: 
 
   | name | type | description |
   | :--- | :--- | :--- |
-  | id | Interger | Transaction No |
-  | date | Interger | Transaction time |
-  | date\_ms | Interger | Transaction time\(ms\) |
+  | id | Integer | Transaction No |
+  | date | Integer | Transaction time |
+  | date\_ms | Integer | Transaction time\(ms\) |
   | amount | String | Transaction amount |
   | price | String | Transaction price |
   | type | String | buy;<br>sell;|
@@ -26,7 +26,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/market/deals?market=BTCBCH&last_id=2
+GET https://api.coinex.com/v1/market/deals?market=BCHBTC&last_id=2
 # Response
 {
   "code": 0,
