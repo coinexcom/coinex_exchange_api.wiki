@@ -10,6 +10,7 @@
   | :--- | :--- | :--- | :--- |
   | market | String | Yes | See<API invocation description·market> |
   | last\_id | Integer | No | Transaction history id, send 0 to draw from the latest record.|
+  | limit | Integer | No(default 100) | Less than or equal to 1000 |
 
 * Return value description: 
 
