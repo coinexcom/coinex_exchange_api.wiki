@@ -17,6 +17,7 @@
   | transfer_side  | String | Optional | in for deposit, out for withdrawal |
   | coin_type | String | Yes | coin type |
   | amount | String | Yes | transfer amount |
+
   If it is the main account using API, transfer_account (the sub account name) and transfer_side (in for deposit, out for withdrawal) are both required.
 
   If it is the sub account using the API, then neither of them is required, and the transfers are to the main account by default.
