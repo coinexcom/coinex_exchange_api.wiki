@@ -9,6 +9,8 @@
 | 25 | Signature error |
 | 35 | Service unavailable |
 | 36 | Service timeout |
+| 40 | Main and sub accounts unpaired |
+| 49 | Transfer to sub account rejected |
 | 107 | Insufficient balance |
 | 227 | tonce check error, correct tonce should be within one minute of the current time |
 | 600 | Order number does not exist |
