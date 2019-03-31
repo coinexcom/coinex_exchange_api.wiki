@@ -14,7 +14,6 @@ GET https://api.coinex.com/v1/market/list
 {
     "code": 0,
     "data": [
-        "BTCBCH",
         "LTCBCH",
         "ETHBCH",
         "ZECBCH",
