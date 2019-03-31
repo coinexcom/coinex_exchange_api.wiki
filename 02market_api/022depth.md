@@ -30,7 +30,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/market/depth?market=btcbch&limit=5&merge=0
+GET https://api.coinex.com/v1/market/depth?market=bchbtc&limit=5&merge=0
 # Response
 {
   "code": 0,
