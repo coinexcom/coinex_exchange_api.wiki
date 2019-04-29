@@ -34,7 +34,7 @@ GET https://api.coinex.com/v1/market/ticker?market=bchbtc
 {
   "code": 0,
   "data": {
-    "date": 1494310546,  # server time when returning
+    "date": 1513865441609,  # server time when returning
     "ticker": {
       "buy": "10.00",           # buy 1
       "buy_amount": "10.00",    # buy 1 amount
