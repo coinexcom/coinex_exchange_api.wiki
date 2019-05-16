@@ -6,6 +6,10 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [API Invocation Description (**Must Read**)](012security_authorization)<br>
 * [Code Error Description](013error_code)<br>
 
+**Common API**
+* [Acquire Currency Rate](070currency_rate)<br>
+* [Acquire Asset Config](071asset_config)<br>
+
 **Market API**
 * [Acquire Market List](020market)<br>
 * [Acquire Market Statistics](021ticker)<br>
