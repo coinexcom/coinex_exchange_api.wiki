@@ -5,9 +5,10 @@
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/common/asset/config](https://api.coinex.com/v1/common/asset/config)  
 * Request parameter: 
+
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
-  | coin_type | String | No | Coin type, e.g. BCH. If no coin_type is entered, the asset config of all the supported coins/tokens will be returned. If coin_type is provided, the asset config of the specific coin/token will be sent back instead.  |
+  | coin_type | String | No | Coin type, e.g. BCH. If no coin_type is entered, the asset config of all the supported coins/tokens will be returned. If coin_type is provided, the asset config of the specific coin/token will be sent back instead.|
 
   
 * Return value description: 

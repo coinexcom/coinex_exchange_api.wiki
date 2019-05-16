@@ -2,7 +2,11 @@
 * [API Invocation Instruction **must read**](012security_authorization)<br>
 * [Code error description](013error_code)<br>
 
-   **Market API**
+**Common API**
+* [Acquire Currency Rate](070currency_rate)<br>
+* [Acquire Asset Config](071asset_config)<br>
+
+**Market API**
 * [Acquire Market List](020market)<br>
 * [Acquire Market Statistics](021ticker)<br>
 * [Acquire Market Depth](022depth)<br>
