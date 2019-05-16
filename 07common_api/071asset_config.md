@@ -15,8 +15,8 @@
 
   | name | type | description |
   | :--- | :--- | :--- |
-  | can_deposit | String | coin type deposit status|
-  | can_withdraw | String | coin type withdraw status |
+  | can_deposit | bool | coin type deposit status|
+  | can_withdraw | bool | coin type withdraw status |
   | deposit_least_amount | String | deposit least amount |
   | withdraw_least_amount | String | withdraw least amount |
   | withdraw_tx_fee | String | withdraw tx fee |
