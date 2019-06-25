@@ -16,6 +16,7 @@
   | page | Interger | Yes | page, start from 1 |
   | limit | Interger | Yes | amount per page(Max. 100) |
   | tonce | Interger | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds since Unix epoch to the current time and error between tonce and server time can not exceed plus or minus 60s |
+  | account_id | Integer | no | margin account ID, See < Inquire Margin Account Market Info> |  
 
 * Return value description:
 

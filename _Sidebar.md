@@ -16,11 +16,13 @@
 
 **Account API**
 * [Inquire Account Info](060balance)<br>
+* [Inquire Margin Account Market Info](067margin_account)<br>
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
 * [Inquire Deposit List](065get_deposit_list)<br>
 * [Transfer between main account and sub account](066sub_account)<br>
+* [Transfer between main account and margin account](068margin_transfer)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
@@ -32,7 +34,18 @@
 * [Acquire Executed Order Detail](0311order_deals)<br>
 * [Acquire User deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>
-* [Mining Difficulty](0310mining_difficulty)<br>
+* [Cancel All Order](035cancel_all)<br>
+
+
+**Margin Trading API**
+* [Inquire Margin Account Info](081margin_account)<br>
+* [Inquire Margin Account of A Currency](082margin_single_account)<br>
+* [Acquire Margin Account Settings](083margin_account_settings)<br>
+* [Acquire Margin Account Settings of A Currency](084margin_single_account_settings)<br>
+* [Acquire Loan List](085margin_loan_history)<br>
+* [Place Loan](086margin_loan)<br>
+* [Place Flat](087margin_flat)<br>
+
 
 ### WebSocket API Introduction
 * [API Invocation Instruction **must read**](041request_description)<br>

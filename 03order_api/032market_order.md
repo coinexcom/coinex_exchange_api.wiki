@@ -16,6 +16,7 @@
   | type | String | Yes | sell: Sell order;<br>buy:Buy order; |
   | amount | String | Yes | Order amount(sell:table number,buy:table amount)<br>when amount min. 0.001, accurate to 4 decimal places;<br>when amount min. 0.01, accurate to 2 decimal places |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  | account_id | Integer | no | margin account ID, See < Inquire Margin Account Market Info> |
 
 * Return value description: 
 
