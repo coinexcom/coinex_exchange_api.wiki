@@ -21,7 +21,7 @@
 * Example
 ```
 # Request
-POST https://api.coinex.com/v1/sub_account/transfer?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
+POST https://api.coinex.com/v1/margin/transfer?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
 # Response
 {
     "code": 0,
