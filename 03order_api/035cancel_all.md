@@ -24,7 +24,7 @@
 
 ```
 # Request
-DELETE https://api.coinex.com/v1/order/pending?id=123&market=BTCBCH&tonce=1513746038205&access_id=BFFA64957AA240F6BBEA26F4E07EC0D9
+DELETE https://api.coinex.com/v1/order/pending?account_id=0&market=BTCBCH&tonce=1513746038205&access_id=BFFA64957AA240F6BBEA26F4E07EC0D9
 
 # Response
 {

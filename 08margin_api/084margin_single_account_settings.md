@@ -6,7 +6,7 @@
 * Request Header:  
   authorization:"xxxx"(32-digit capital letters, see generating method in \<API invocation instruction\>)
 
-* Request Url:[https://api.coinex.com/v1/margin/config/<string:market>](https://api.coinex.com/v1/margin/config/<string:market>)
+* Request Url:[https://api.coinex.com/v1/margin/config](https://api.coinex.com/v1/margin/config)
 
 * Request parameter: 
 
@@ -28,7 +28,7 @@
 
 ```
 # Request
-GET https://api.coinex.com/v1/margin/config/btcusdt?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
+GET https://api.coinex.com/v1/margin/config？access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205&market=BTCUSDT
 # Response
 {
  "code": 0,
