@@ -37,7 +37,7 @@
 * [Cancel All Order](035cancel_all)<br>
 
 
-**Margin Trading API**
+**Margin API**
 * [Inquire Margin Account Info](081margin_account)<br>
 * [Inquire Margin Account of A Currency](082margin_single_account)<br>
 * [Acquire Margin Account Settings](083margin_account_settings)<br>
