@@ -47,6 +47,16 @@
 * [Place Flat](087margin_flat)<br>
 
 
+**Future API**
+* [Inquire Future Account Info](091future_account)<br>
+* [Inquire Future Account of A Currency](092future_single_account)<br>
+* [Acquire Future Account Settings](093future_account_settings)<br>
+* [Acquire Future Account Settings of A Currency](094future_single_account_settings)<br>
+* [Acquire Loan List](095future_loan_history)<br>
+* [Place Loan](096future_loan)<br>
+* [Place Flat](097future_flat)<br>
+
+
 ### WebSocket API Introduction
 * [API Invocation Instruction **must read**](041request_description)<br>
 * [Code error description](042error_code)<br>
