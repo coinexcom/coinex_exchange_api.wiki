@@ -14,7 +14,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
-  | market | String | Yes | See<API invocation description·market> |
+  | account_id | Integer | market account ID, See <  Inquire Future Account Market Info> |
   | coin_type | String | Yes | Coin type, e.g. BCH |
   | amount | String | Yes | repay amount |
   | loan_id | Integer | No | borrow ID . all borrowed token under this market will be repay if the field is left blank |

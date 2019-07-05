@@ -34,7 +34,7 @@ GET https://api.coinex.com/v1/future/config?access_id=4DA36FFC61334695A66F8D2902
  "data": [
    {
    "market": "F-BTCUSDT",
-   "BTC": {
+   "F-BTC": {
      "amount": "1.0",
      "leverage": 5,
    },

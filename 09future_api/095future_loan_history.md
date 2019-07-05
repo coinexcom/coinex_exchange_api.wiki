@@ -14,7 +14,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
-  | market | String | No | See<API invocation description·market> |
+  | account_id | Integer | market account ID, See <  Inquire Future Account Market Info> |
   | status | String | No | status |
   | page | Integer | No |  Page, start from 1 |
   | limit | Integer | No | Amount per page(1-100) |
@@ -43,8 +43,8 @@ GET https://api.coinex.com/v1/future/loan/history?access_id=4DA36FFC61334695A66F
    {
      "loan_id": 89,
      "create_time": 1515806440,
-     "market": "BTCUSDT",
-     "coin_type": "BTC",
+     "market": "F-BTCUSDT",
+     "coin_type": "F-BTC",
      "loan_amount": "1.34216421",
      "unflat_amount": "1.00321543",
      "status": "pass",

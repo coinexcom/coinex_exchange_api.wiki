@@ -24,6 +24,7 @@
   | market_type | String | <API invocation description·market> |
   | trading_name | String | trading coin name |
   | pricing_name | String | pricing coin name |
+  | future_name | String | future coin name |
   | balance | Object | balance |
   | frozen | Object | amount frozen(not available) |
   | loan | Object | amount loaned info |
@@ -39,12 +40,13 @@ GET https://api.coinex.com/v1/future/account?access_id=4DA36FFC61334695A66F8D290
 {
  "code": 0,
  "data": {
-   "BTCUSDT": {
+   "F-BTCUSDT": {
        "account_id": 1,
        "leverage": 5,
        "market_type": "F-BTCUSDT",
        "trading_name": "F-BTC",
        "pricing_name": "USDT",
+       "future_name": "F-BTC",
        "balance": {                 
          "trading": "13.60109",   
          "pricing": "2590.16"
