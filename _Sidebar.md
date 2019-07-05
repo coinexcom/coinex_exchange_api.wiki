@@ -17,12 +17,14 @@
 **Account API**
 * [Inquire Account Info](060balance)<br>
 * [Inquire Margin Account Market Info](067margin_account)<br>
+* [Inquire Future Account Market Info](069future_account)<br>
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
 * [Inquire Deposit List](065get_deposit_list)<br>
 * [Transfer between main account and sub account](066sub_account)<br>
 * [Transfer between main account and margin account](068margin_transfer)<br>
+* [Transfer between main account and future account](070future_transfer)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
