@@ -18,7 +18,7 @@
   | amount | String | Yes | order amount, min. 0.001, accurate to 8 decimal places |
   | price | String | Yes | order amount, accurate to 8 decimal places |
   | source_id | String | no | user defines number and return |
-  | account_id | Integer | no | margin account ID, See < Inquire Margin Account Market Info> |
+  | account_id | Integer | no | margin account ID/future account ID. If margin trade, See < Inquire Margin Account Market Info>. If future trade, See < Inquire Future Account Market Info>. |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
 * Return value description: 
