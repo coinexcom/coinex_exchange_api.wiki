@@ -29,7 +29,7 @@
   | actual_amount | actual withdrawal amount |
   | tx_id | tx id |
   | coin_address | withdrawal address |
-  | tx_free | tx free |
+  | tx_fee | tx fee |
   | confirmations | confirmations |
   | coin_type | coin type |
   | status | audit;<br>pass;<br>processing;<br>confirming;<br>not\_pass;<br>cancel;<br>finish;<br>fail; |
