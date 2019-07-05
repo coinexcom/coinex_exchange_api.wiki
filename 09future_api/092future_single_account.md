@@ -23,14 +23,13 @@
   | account_id | Integer | market account ID, See < Inquire Future Account Market Info> |
   | leverage |Integer | maximum leverage |
   | market_type | String | <API invocation description·market> |
-  | sell_asset_type | String | sell coin name, equal "sell_type" |
-  | buy_asset_type | String | buy coin name, equal "buy_type" |
+  | trading_name | String | trading coin name |
+  | pricing_name | String | pricing coin name |
   | balance | Object | balance |
   | frozen | Object | amount frozen(not available) |
   | loan | Object | amount loaned info |
-  | can_transfer | Object | available transfer amount |
+  | can_transfer | String | available transfer amount |
   | warn_rate | String | warn rate |
-  | liquidation_price | String | burst price |
 
 * Example: 
 
@@ -45,26 +44,22 @@ GET https://api.coinex.com/v1/future/account?access_id=4DA36FFC61334695A66F8D290
    "account_id": 1,
    "leverage": 5,
    "market_type": "BTCUSDT",
-   "sell_asset_type": "BTC",
-   "buy_asst_type": "USDT",
+   "trading_name": "BTC",
+   "pricing_name": "USDT",
    "balance": {                 
-     "sell_type": "13.60109",   
-     "buy_type": "2590.16"
+     "trading": "13.60109",   
+     "pricing": "2590.16"
    },
    "frozen": {                 
-     "sell_type": "0",   
-     "buy_type": "90.01"
+     "trading": "0",   
+     "pricing": "90.01"
    },
    "loan": {                    # loaned amount info
-     "sell_type": "3.60109",    # sell coin loaned amount
-     "buy_type": "590.16"       # buy coin loaned amount
+     "trading": "3.60109",    # trading coin loaned amount
+     "pricing": "590.16"       # pricing coin loaned amount
    },
-   "can_transfer": {                 
-     "sell_type": "0",   
-     "buy_type": "0"
-   },
+   "can_transfer": "0",
    "warn_rate": "1.21",
-   "liquidation_price": "7078,831",
   },
  },
  "message": "Ok"
