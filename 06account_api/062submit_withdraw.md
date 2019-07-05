@@ -29,7 +29,7 @@
   | actual_amount | actual amount |
   | tx_id | tx id |
   | coin_address | coin address |
-  | tx_free | tx free |
+  | tx_fee | tx fee |
   | confirmations | confirmations |
   | coin_type | coin type |
   | status | status of withdrawal |
