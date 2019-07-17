@@ -26,7 +26,7 @@
   | trading_name | String | trading coin name |
   | pricing_name | String | pricing coin name |
   | future_name | String | future coin name |
-  | balance | Object | balance |
+  | balance | Object | amount available |
   | frozen | Object | amount frozen(not available) |
   | loan | Object | amount loaned info |
   | can_transfer | String | available transfer amount |

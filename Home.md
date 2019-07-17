@@ -32,15 +32,18 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
+* [Place Multiple Limit Orders](0312limit_batch_orders)<br>
 * [Place Market Order](032market_order)<br>
 * [Place IOC Order](033IOC_order)<br>
 * [Acquire Unexecuted Order List](034pending)<br>
 * [Acquire Executed Order List](036finished)<br>
 * [Acquire Order Status](037order_status)<br>
+* [Acquire Multiple Orders Status](0313batch_orders_status)<br>
 * [Acquire Executed Order Detail](0311order_deals)<br>
-* [Acquire User deals](039user_deals)<br>
+* [Acquire User Deals](039user_deals)<br>
 * [Cancel Order](035cancel)<br>
-* [Cancel All Order](035cancel_all)<br>
+* [Cancel Multiple Orders](0314cancel_batch)<br>
+* [Cancel All Orders](0315cancel_all)<br>
 
 
 **Margin API**

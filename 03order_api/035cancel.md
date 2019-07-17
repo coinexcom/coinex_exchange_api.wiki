@@ -16,6 +16,7 @@
   | id | Integer | Yes | Unexecuted order No |
   | market | String | Yes | See <API invocation description·market> |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds since Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  | account_id | Integer | No | main account ID: 0, margin account ID: See < Inquire Margin Account Market Info >, future account ID: See < Inquire Future Account Market Info > |
 
 * Return value description: 
 
