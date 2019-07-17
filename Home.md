@@ -59,6 +59,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 **Future API**
 * [Inquire Future Account Info](091future_account)<br>
 * [Inquire Future Account of A Currency](092future_single_account)<br>
+* [Inquire Future Limit Price](098future_limit_price)<br>
 * [Acquire Future Account Settings](093future_account_settings)<br>
 * [Acquire Future Account Settings of A Currency](094future_single_account_settings)<br>
 * [Acquire Loan List](095future_loan_history)<br>
