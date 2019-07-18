@@ -2,7 +2,7 @@
 
 * Request description: Inquire margin market ID map info. 
 * Request type: GET  
-* Signature required: Yes
+* Signature required: No
 * Request Url:[https://api.coinex.com/v1/margin/market](https://api.coinex.com/v1/margin/market)
 
 * Request parameter: 
@@ -18,8 +18,8 @@ GET https://api.coinex.com/v1/margin/market
 {
  "code": 0,
  "data": {
-   "1": "BTCUSDT",    # 1:account_id, BTCUSDT:market
-   "2": "BCHUSDT",
+   "BTCUSDT": "1",    # BTCUSDT:market, 1:account ID
+   "BCHUSDT": "2",
    ......
  },
  "message": "Ok"

@@ -2,7 +2,7 @@
 
 * Request description: Inquire future market ID map info. 
 * Request type: GET  
-* Signature required: Yes
+* Signature required: No
 * Request Url:[https://api.coinex.com/v1/future/market](https://api.coinex.com/v1/future/market)
 
 * Request parameter: 
@@ -18,8 +18,8 @@ GET https://api.coinex.com/v1/future/market
 {
  "code": 0,
  "data": {
-   "10001": "F-BTCUSDT",    # 1:account_id, F-BTCUSDT:market
-   "10002": "F-DOTUSDT",
+   "F-BTCUSDT": "10001",    # F-BTCUSDT:market, 1:account ID 
+   "F-DOTUSDT": "10002",
    ......
  },
  "message": "Ok"
