@@ -15,7 +15,7 @@
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | coin_type | String | Yes | coin_type |
-  | smart_contract_name | String | Yes | |
+  | smart_contract_name | String | No | |
   | coin_address | String | Yes | Withdrawal address, which must be authorized.  While withdrawing XMR or XMC, use ":" to put “address” and “payment_id” together and form "coin_address", e.g. XXXX:yyyy. While withdrawing XRP, use ":" to put “address” and “tag” together and form "coin_address" if it has "tag". Inter-user transfer supported via registered Mobile or Email in CoinEx|
   | transfer_method | String | Yes | 1.onchain -- Normal transfer  2.local -- Inter-user transfer |
   | actual_amount | String | Yes | Withdrawal actual amount. Actual means the actual amount of coins arrived in account after deducting withdrawal fees. Check withdrawal fees: https://www.coinex.com/fees |
