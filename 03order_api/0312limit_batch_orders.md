@@ -7,13 +7,13 @@
 * Request Header: 
   
   authorization:"xxxx" (32-digit capital letters, see generating methos in \<API invocation instruction\>)
-* Request Url:[https://api.coinex.com/v1/order/batchlimit](https://api.coinex.com/v1/order/batchlimit)
+* Request Url:[https://api.coinex.com/v1/order/limit/batch](https://api.coinex.com/v1/order/limit/batch)
 * Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | batch_orders| Array | Yes | multiple orders array |
+  | batch_orders| String(json) | Yes | multiple orders json format string |
   | market | String | Yes | See <API invocation description·market> |
   | type | String | Yes | sell: sell order;<br>buy: buy order; |
   | amount | String | Yes | order amount, min. 0.001, accurate to 8 decimal places |
@@ -53,37 +53,33 @@ POST https://api.coinex.com/v1/order/batchlimit
   "tonce": 1513746038205,
   "market":"BTCBCH",  # market type
   "account_id":"2",
-  "batch_orders": [
-    {
-      "amount": "56.5",  # order count
-      "price": "10",   # order price
-      "type": "sell",    # order type
-      "source_id": "123" # user defines number and return
-    },
-    ......
-  ]
+  "batch_orders": '[{"source_id": "123", "amount": "56.5", "type": "sell", "price": "10"}, {"source_id": "234", "amount": "56.6", "type": "sell", "price": "10.5"}]'
 }
 # Response
 {
   "code": 0,
   "data": [
             {
-                "amount": "56.5",              # order count       
-                "avg_price": "11641.3",        # average order price
-                "create_time": 1496798479,     # order placing time 
-                "deal_amount": "56.5",         # executed amount
-                "deal_fee": "1315.4669122",    # transaction fee
-                "deal_money": "657733.4561",   # executed value
-                "id": 300032,                  # order no.
-                "left": "0",                   # unexecuted amount
-                "maker_fee_rate": "0.001",     # maker rate
-                "market": "BTCBCH",            # market
-                "order_type": "limit",         # order type: limit: limit order;market: market order;
-                "price": "10",                 # order price
-                "source_id": "123",            # user-defined no.
-                "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
-                "taker_fee_rate": "0.002",     # taker rate
-                "type": "sell"                 # order type: sell: sell;buy: buy;
+                "code": 0,
+                "data": {
+                    "amount": "56.5",              # order count       
+                    "avg_price": "11641.3",        # average order price
+                    "create_time": 1496798479,     # order placing time 
+                    "deal_amount": "56.5",         # executed amount
+                    "deal_fee": "1315.4669122",    # transaction fee
+                    "deal_money": "657733.4561",   # executed value
+                    "id": 300032,                  # order no.
+                    "left": "0",                   # unexecuted amount
+                    "maker_fee_rate": "0.001",     # maker rate
+                    "market": "BTCBCH",            # market
+                    "order_type": "limit",         # order type: limit: limit order;market: market order;
+                    "price": "10",                 # order price
+                    "source_id": "123",            # user-defined no.
+                    "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
+                    "taker_fee_rate": "0.002",     # taker rate
+                    "type": "sell"                 # order type: sell: sell;buy: buy;
+                    },
+                "message": "",
             },
             ......
           ]
