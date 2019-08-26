@@ -13,7 +13,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | market_type | String | Yes | market_type |
-  | amount | String | Yes | amount to contract to issue |
+  | amount | String | Yes | contract amount to issue |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
 * Return value description:
