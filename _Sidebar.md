@@ -63,6 +63,12 @@
 * [Place Loan](096future_loan)<br>
 * [Place Flat](097future_flat)<br>
 
+**Option API**
+* [Acquire Option Market](101option_market)<br>
+* [Acquire Option Market Detail](102option_market)<br>
+* [Issue Option Contract](103option_issue)<br>
+* [Redeem Option Contract ](104option_redeem)<br>
+
 
 ### WebSocket API Introduction
 * [API Invocation Instruction **must read**](041request_description)<br>
