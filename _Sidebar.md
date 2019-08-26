@@ -65,7 +65,7 @@
 
 **Option API**
 * [Acquire Option Market](101option_market)<br>
-* [Acquire Option Market Detail](102option_market)<br>
+* [Acquire Option Market Detail](102option_market_detail)<br>
 * [Issue Option Contract](103option_issue)<br>
 * [Redeem Option Contract ](104option_redeem)<br>
 
