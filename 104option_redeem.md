@@ -46,7 +46,9 @@ POST https://api.coinex.com/v1/option/redeem?access_id=4DA36FFC61334695A66F8D290
   | market_type | String | Yes |market type |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
+
 * Return value description:
+
   | name | type | description |
   | :--- | :--- | :--- |
   | avai_amount | String | available amount |
