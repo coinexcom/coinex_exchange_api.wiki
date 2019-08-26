@@ -12,7 +12,7 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | market_type | String | market type |
+  | market_type | String | Yes |market type |
   | amount | String | Yes | contract amount to redeem |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
@@ -43,7 +43,7 @@ POST https://api.coinex.com/v1/option/redeem?access_id=4DA36FFC61334695A66F8D290
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | market_type | String | market type |
+  | market_type | String | Yes |market type |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
 
 * Return value description:
