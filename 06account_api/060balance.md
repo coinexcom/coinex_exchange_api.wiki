@@ -1,6 +1,7 @@
 # Inquire Account Info
 
 * Request description: Inquire account asset constructure. 
+    **When the total assets (available + frozen) of a coin are 0, no coin data return.**
 * Request type: GET  
 * Signature required: Yes
 * Request Header:  
