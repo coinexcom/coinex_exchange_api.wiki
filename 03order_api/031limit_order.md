@@ -77,8 +77,8 @@ POST https://api.coinex.com/v1/order/limit
     "source_id": "123",            # user-defined no.
     "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
     "taker_fee_rate": "0.002",     # taker rate
-    "type": "sell"                 # order type: sell: sell;buy: buy;
-    "client_id": "xxx" .           # client_id: return what you give
+    "type": "sell",                # order type: sell: sell;buy: buy;
+    "client_id": "xxx",            # client_id: return what you give
   },
   "message": "Ok"
 }
