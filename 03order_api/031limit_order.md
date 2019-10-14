@@ -20,6 +20,7 @@
   | source_id | String | no | user defines number and return |
   | account_id | Integer | no | main account ID: 0, margin account ID: See < Inquire Margin Account Market Info >, future account ID: See < Inquire Future Account Market Info > |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  | client_id | String | No | client_id is the custom id of order. Currently, it only supports uppercase and lowercase letters, numbers, hyphens and underlines, and it should be less than 32 bytes.|
 
 * Return value description: 
 
@@ -76,6 +77,7 @@ POST https://api.coinex.com/v1/order/limit
     "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
     "taker_fee_rate": "0.002",     # taker rate
     "type": "sell"                 # order type: sell: sell;buy: buy;
+    "client_id": "xxx" .           # client_id: return what you give
   },
   "message": "Ok"
 }
