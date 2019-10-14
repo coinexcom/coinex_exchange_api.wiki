@@ -41,6 +41,7 @@
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
+  | client_id | String | client_id: return what you give;|
 
 * Example: 
 
@@ -53,7 +54,7 @@ POST https://api.coinex.com/v1/order/batchlimit
   "tonce": 1513746038205,
   "market":"BTCBCH",  # market type
   "account_id":"2",
-  "batch_orders": '[{"source_id": "123", "amount": "56.5", "type": "sell", "price": "10"}, {"source_id": "234", "amount": "56.6", "type": "sell", "price": "10.5"}]'
+  "batch_orders": '[{"source_id": "123", "amount": "56.5", "type": "sell", "price": "10", "client_id": "xxxx"}, {"source_id": "234", "amount": "56.6", "type": "sell", "price": "10.5", "client_id": "xxxxx"}]'
 }
 # Response
 {
@@ -77,7 +78,8 @@ POST https://api.coinex.com/v1/order/batchlimit
                     "source_id": "123",            # user-defined no.
                     "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
                     "taker_fee_rate": "0.002",     # taker rate
-                    "type": "sell"                 # order type: sell: sell;buy: buy;
+                    "type": "sell",                # order type: sell: sell;buy: buy;
+                    "client_id": "xxxx"
                     },
                 "message": "",
             },
