@@ -41,6 +41,7 @@
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
+  | client_id | String | client_id: what you give |
 
 * Example: 
 
