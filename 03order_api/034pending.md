@@ -38,6 +38,7 @@
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed;<br>To guarantee server performance, all cancelled unexecuted orders will be deleted. |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;| 
+  | client_id | String | order client id |
 
 * Example:
 
@@ -67,7 +68,8 @@ GET https://api.coinex.com/v1/order/pending?page=1&limit=1&market=BTCBCH&access_
         "price": "10.00",         # order price
         "status": "not_deal",     # order status
         "taker_fee_rate": "0.002",# taker fee
-        "type": "sell"            # buy/sell type
+        "type": "sell",           # buy/sell type
+        "client_id": "xxxxx",     # order client id
       }
     ],
     "has_next": true              # Is there a next page
