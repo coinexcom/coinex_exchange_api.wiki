@@ -17,6 +17,7 @@
   | amount | String | Yes | Order amount(sell:table number,buy:table amount)<br>when amount min. 0.001, accurate to 4 decimal places;<br>when amount min. 0.01, accurate to 2 decimal places |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | account_id | Integer | no | margin account ID, See < Inquire Margin Account Market Info> |
+  | client_id | String | no | client_id is the custom id of order. Currently, it only supports uppercase and lowercase letters, numbers, hyphens and underlines, and it should be less than 32 bytes. |
 
 * Return value description: 
 
@@ -37,6 +38,7 @@
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
+  | client_id | String | return what you give |
 
 * Example:
 
@@ -70,7 +72,8 @@ POST https://api.coinex.com/v1/order/market
     "source_id": "123",            # user-defined no.
     "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
     "taker_fee_rate": "0.002",     # taker rate
-    "type": "sell"                 # order type: sell: sell;buy: buy;
+    "type": "sell",                # order type: sell: sell;buy: buy;
+    "client_id": "xxxx",           # client id: return what you give
   },
   "message": "Ok"
 }
