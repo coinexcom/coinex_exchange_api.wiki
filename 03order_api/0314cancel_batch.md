@@ -37,6 +37,7 @@
   | status | String | cancel: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
+  | client_id | String | order client id |
 
 * Example:
 
@@ -66,7 +67,8 @@ DELETE https://api.coinex.com/v1/order/pending/batch?batch_ids=123,234,345&marke
             "source_id": "123",            # user-defined no.
             "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
             "taker_fee_rate": "0.002",     # taker fee
-            "type": "sell"                 # order type: sell:sell;buy:buy; 
+            "type": "sell",                # order type: sell:sell;buy:buy; 
+            "client_id": "xxxx",           # order client id
           },
         "message": "",
       },
