@@ -41,9 +41,8 @@
         "source": "api.v1",
         "taker_fee": "0.001", 
         "type": 1,                    # 1 limit order, 2 market order.
-        "user":5,                     # user id,
-        "last_deal_amount": "0",      # last amount of order deal
-        "last_deal_price": "0"        # last price of order deal
+        "user":5                   # user id,
+        
       }
     ]
   },
@@ -87,6 +86,8 @@
         "taker_fee": "0.001", 
         "type": 1, # 1 limit order, 2 market order.
         "user":5, 
+        "last_deal_amount": "0",      # last amount of order deal
+        "last_deal_price": "0"        # last price of order deal
       }]
   ], 
   "id": null
