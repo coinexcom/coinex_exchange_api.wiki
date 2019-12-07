@@ -68,7 +68,7 @@
   "method": "order.update", 
   "params": [
    3,      #event: event type，Integer, 1: PUT, 2: UPDATE, 3: FINISH
-   [{
+   {
         "amount": "1",
         "ctime":1513735851.478356,
         "deal_fee": "0.0001",
@@ -88,7 +88,7 @@
         "user":5, 
         "last_deal_amount": "0",      # last amount of order deal
         "last_deal_price": "0"        # last price of order deal
-      }]
+      }
   ], 
   "id": null
 }
