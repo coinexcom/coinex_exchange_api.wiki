@@ -157,7 +157,7 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
   "id":15
 }
 
-##notify
+#notify
 
 [
     true,
