@@ -143,6 +143,7 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
 
 * ### Subscribe full market depth, support full depth data of market in websocket subscription
 
+```
 #Example
 
 #Request
