@@ -78,7 +78,8 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
           "12.94",          #Sell out price
           "0.1524"          #Sell out count
         ]
-      ]
+      ],
+      "checksum": 21658179
     }
   ], 
   "id": null
@@ -132,7 +133,8 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
           "12.94",          #Sell out price
           "0.1524"          #Sell out count
         ]
-      ]
+      ],
+      "checksum": 21658179
     }
   ], 
   "id": null
