@@ -157,7 +157,8 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
   "id":15
 }
 
-# Update Response of subscribe_full 
+##notify
+
 [
     true,
     {
@@ -165,7 +166,10 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
             ["10000.00", "10.00000000"], ["10001.00", "10.00000000"]
         ],
         "bids": [
-            ["9999.00", "1.50000000"], ["9998.00", "1.50000000"], ["9997.00", "8.00000000"], ["9996.00", "135.00000000"]
+            ["9999.00", "1.50000000"], 
+            ["9998.00", "1.50000000"], 
+            ["9997.00", "8.00000000"], 
+            ["9996.00", "135.00000000"]
         ],
         "last": "0.10",
         "time": 1574838026364,
