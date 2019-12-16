@@ -3,8 +3,8 @@
 * #### Acquire market depth.
 
 See request count and merge constraint here [Acquire market depth](022depth)
-* result: checksum is a signed integer (32 bit) and is for verify the accuracy of depth data, 
-the checksum string will be bid1_price:bid1_amount:bid2_price:bid2_amount:ask1_price:ask1_amount:...
+* result: checksum is a signed integer (32 bit) of full depth data and is for verify the accuracy of depth data, the checksum 
+string will be bid1_price:bid1_amount:bid2_price:bid2_amount:ask1_price:ask1_amount:...
 if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_price:ask2_amount...
 
 ```
