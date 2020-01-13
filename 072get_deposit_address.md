@@ -1,7 +1,3 @@
----
-title: Enquire deposit address
-category: 002-account API
----
 
 > Example:  
 
