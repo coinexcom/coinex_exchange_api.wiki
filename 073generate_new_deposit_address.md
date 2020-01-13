@@ -1,7 +1,5 @@
----
-title: Generate deposit address
-category: 002-account API
----
+# Generate deposit address
+
 
 > Example:  
 
