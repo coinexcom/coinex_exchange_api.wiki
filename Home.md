@@ -31,6 +31,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Transfer between main account and margin account](068margin_transfer)<br>
 * [Transfer between main account and future account](070future_transfer)<br>
 * [Get deposit address](072get_deposit_address)<br>
+* [Generate deposit address](073generate_new_deposit_address)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
