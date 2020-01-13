@@ -1,4 +1,4 @@
-
+# Get deposit address
 > Example:  
 
 ```json
