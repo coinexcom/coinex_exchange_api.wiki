@@ -18,14 +18,12 @@
 **Account API**
 * [Inquire Account Info](060balance)<br>
 * [Inquire Margin Account Market Info](067margin_account)<br>
-* [Inquire Future Account Market Info](069future_account)<br>
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
 * [Inquire Deposit List](065get_deposit_list)<br>
 * [Transfer between main account and sub account](066sub_account)<br>
 * [Transfer between main account and margin account](068margin_transfer)<br>
-* [Transfer between main account and future account](070future_transfer)<br>
 * [Get deposit address](072get_deposit_address)<br>
 * [Generate deposit address](073generate_new_deposit_address)<br>
 
@@ -53,17 +51,6 @@
 * [Acquire Loan List](085margin_loan_history)<br>
 * [Place Loan](086margin_loan)<br>
 * [Place Flat](087margin_flat)<br>
-
-
-**Future API**
-* [Inquire Future Account Info](091future_account)<br>
-* [Inquire Future Account of A Currency](092future_single_account)<br>
-* [Inquire Future Limit Price](098future_limit_price)<br>
-* [Acquire Future Account Settings](093future_account_settings)<br>
-* [Acquire Future Account Settings of A Currency](094future_single_account_settings)<br>
-* [Acquire Loan List](095future_loan_history)<br>
-* [Place Loan](096future_loan)<br>
-* [Place Flat](097future_flat)<br>
 
 **Option API**
 * [Acquire Option Market](101option_market)<br>
