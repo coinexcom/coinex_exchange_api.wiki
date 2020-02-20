@@ -34,7 +34,7 @@
   | create_time | create time |
   | explorer | explorer |
   | remark | remark |
-  | status | status |
+  | status | processing，confirming，cancel，finish |
   | status_display | Status displayed |
   | transfer_method | transfer method |
   | tx_id | tx id |
