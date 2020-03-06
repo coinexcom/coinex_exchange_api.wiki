@@ -62,6 +62,9 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Issue Option Contract](103option_issue)<br>
 * [Redeem Option Contract ](104option_redeem)<br>
 
+**Contract API**
+* [Balance Transfer](091balance_transfer)<br>
+
 
 ### WebSocket API Introduction
 * [API Invocation Description (**Must Read**)](041request_description)<br>
