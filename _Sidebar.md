@@ -58,6 +58,9 @@
 * [Issue Option Contract](103option_issue)<br>
 * [Redeem Option Contract ](104option_redeem)<br>
 
+**Contract API**
+* [Balance Transfer](091balance_transfer)<br>
+
 
 ### WebSocket API Introduction
 * [API Invocation Instruction **must read**](041request_description)<br>
