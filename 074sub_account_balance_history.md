@@ -20,11 +20,12 @@
 * Return value description:
   | name | type | description |
   | :--- | :--- | :--- |
-  | time | Integer | unix timestamp |
+  | time | Integer | unix timestamp (default order by type) |
   | coin_type | String | coin type |
   | amount | String | transfer amount |
   | transfer_from | String | transfer from user name |
   | transfer_to | String | transfer to user name |
+
 * Example: 
 ```
 # Request
