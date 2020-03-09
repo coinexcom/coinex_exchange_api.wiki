@@ -26,6 +26,8 @@
 * [Transfer between main account and margin account](068margin_transfer)<br>
 * [Get deposit address](072get_deposit_address)<br>
 * [Generate deposit address](073generate_new_deposit_address)<br>
+* [Inquire Sub Account Balance](074sub_account_balance)<br>
+* [Inquire Sub Account Balance History](074sub_account_balance_history)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
