@@ -21,6 +21,7 @@
   | :--- | :--- | :--- |
   | available | String | available amount |
   | frozen | String | frozen amount |
+
 * Example: 
 ```
 # Request
@@ -28,7 +29,9 @@ GET https://api.coinex.com/v1/sub_account/balance
 # Request.Params
 {
     "sub_user_name": "jcc", 
-    "coin_type": "ETH"
+    "coin_type": "ETH",
+    "access_id": "BFFA64957AA240F6BBEA26F4E07EC0D9",
+    "tonce": 1513746038205,
 }
 # Response
 {
