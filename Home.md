@@ -58,12 +58,6 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Place Loan](086margin_loan)<br>
 * [Place Flat](087margin_flat)<br>
 
-**Option API**
-* [Acquire Option Market](101option_market)<br>
-* [Acquire Option Market Detail](102option_market_detail)<br>
-* [Issue Option Contract](103option_issue)<br>
-* [Redeem Option Contract ](104option_redeem)<br>
-
 **Contract API**
 * [Balance Transfer](091balance_transfer)<br>
 
