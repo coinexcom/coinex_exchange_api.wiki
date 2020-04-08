@@ -28,7 +28,6 @@
   | deal\_amount | String | count |
   | deal\_fee | String | transaction fee |
   | deal\_money | String | executed value |
-  | finished\_time | Interger | complete time |
   | id | Interger | Order No. |
   | maker\_fee\_rate | String | maker fee |
   | market | String | See <API invocation description·market>|
