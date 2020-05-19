@@ -12,6 +12,7 @@
 | 40 | Main and sub accounts unpaired |
 | 49 | Transfer to sub account rejected |
 | 107 | Insufficient balance |
+| 115 | forbid trading |
 | 227 | tonce check error, correct tonce should be within one minute of the current time |
 | 600 | Order number does not exist |
 | 601 | Other user's order |
