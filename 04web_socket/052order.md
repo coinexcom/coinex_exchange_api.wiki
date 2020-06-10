@@ -25,31 +25,41 @@
     "offset": 0,
     "total": 1,
     "records": [
-      {
-        "amount": "1",
-        "ctime":1513735851.478356,     # create time
-        "deal_fee": "0.0001",
-        "deal_money": "3.04",
-        "deal_stock": "0.03", 
-        "id": 51880,
-        "left": "0.97",
-        "maker_fee": "0",
-        "market": "BTCBCH",
-        "mtime": 1513735851.478364,   # modify time
-        "price": "9",
-        "side": 2,                    # 1 sell, 2 buy.
-        "source": "api.v1",
-        "taker_fee": "0.001", 
-        "type": 1,                    # 1 limit order, 2 market order.
-        "user":5                   # user id,
-        
+     {
+          "id": 48239,
+          "type": 1,
+          "side": 2,
+          "user": 553,
+          "account": 0,
+          "option": 32,
+          "ctime": 1590373332.036361,
+          "mtime": 1590373332.036361,
+          "market": "BCHBTC",
+          "source": "outest",
+          "client_id": "abc",
+          "price": "0.01900000",
+          "amount": "2.00000000",
+          "taker_fee": "0.0001",
+          "maker_fee": "0.0001",
+          "left": "2.00000000",
+          "deal_stock": "0.00000000",
+          "deal_money": "0.00000000000000000000",
+          "deal_fee": "0.000000000000000000000000",
+          "asset_fee": "0.000000000000000000000000",
+          "fee_discount": "1.0000",
+          "last_deal_amount": "0",
+          "last_deal_price": "0",
+          "last_deal_time": 0.0,
+          "last_deal_id": 0,
+          "last_role": 0,
+          "fee_asset": null
       }
     ]
   },
   "id": 15
  }
- ```
- 
+```
+
 * #### Subscribe Order
 
 ```
@@ -67,28 +77,36 @@
 {
   "method": "order.update", 
   "params": [
-   3,      #event: event type，Integer, 1: PUT, 2: UPDATE, 3: FINISH
-   {
-        "amount": "1",
-        "ctime":1513735851.478356,
-        "deal_fee": "0.0001",
-        "deal_money": "3.04",
-        "deal_stock": "0.03",
-        "ftime":1513735851.478364,
-        "id": 51880,
-        "left": "0.97",
-        "maker_fee": "0",
-        "market": "BTCBCH",
-        "mtime": 1513735851.478364,
-        "price": "9",
-        "side": 2,  # 1 sell, 2 buy.
-        "source": "api.v1",
-        "taker_fee": "0.001", 
-        "type": 1, # 1 limit order, 2 market order.
-        "user":5, 
-        "last_deal_amount": "0",      # last amount of order deal
-        "last_deal_price": "0"        # last price of order deal
-      }
+       2,    #event: event type，Integer, 1: PUT, 2: UPDATE, 3: FINISH
+       {
+            "id": 48239,
+            "type": 1,
+            "side": 2,
+            "user": 553,
+            "account": 0,
+            "option": 32,
+            "ctime": 1590373332.036361,
+            "mtime": 1590373332.036361,
+            "market": "BCHBTC",
+            "source": "outest",
+            "client_id": "abc",
+            "price": "0.01900000",
+            "amount": "2.00000000",
+            "taker_fee": "0.0001",
+            "maker_fee": "0.0001",
+            "left": "2.00000000",
+            "deal_stock": "0.00000000",
+            "deal_money": "0.00000000000000000000",
+            "deal_fee": "0.000000000000000000000000",
+            "asset_fee": "0.000000000000000000000000",
+            "fee_discount": "1.0000",
+            "last_deal_amount": "0",
+            "last_deal_price": "0",
+            "last_deal_time": 0.0,
+            "last_deal_id": 0,
+            "last_role": 0,
+            "fee_asset": null 
+       }
   ], 
   "id": null
 }
