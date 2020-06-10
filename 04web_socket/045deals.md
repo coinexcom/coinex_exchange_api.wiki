@@ -24,8 +24,7 @@
       "time": 1496458040.059284, #order time
       "price": "17868.41",       #order price
       "id": 29433,               #order no
-      "amount": "0.0281",        #order count
-      "client_id": "abc"         #client id
+      "amount": "0.0281"         #order count
     }
   ],
   “id": 16
