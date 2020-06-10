@@ -23,8 +23,9 @@
       "type": "sell",            #order type
       "time": 1496458040.059284, #order time
       "price": "17868.41",       #order price
-      "id": 29433,               #order no.
-      "amount": "0.0281"         #order count
+      "id": 29433,               #order no
+      "amount": "0.0281",        #order count
+      "client_id": "abc"         #client_id
     }
   ],
   “id": 16
@@ -55,8 +56,9 @@
         "type": "sell",             #order type
         "time": 1496458040.059284,  #order time  
         "price": "17868.41",        #order price
-        "id": 29433,                #order no.
-        "amount": "0.0281"          #order count
+        "id": 29433,                #order no
+        "amount": "0.0281",         #order count
+        "client_id": "abc"          #client_id
       }
     ]
   ], 
