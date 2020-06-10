@@ -25,7 +25,7 @@
       "price": "17868.41",       #order price
       "id": 29433,               #order no
       "amount": "0.0281",        #order count
-      "client_id": "abc"         #client_id
+      "client_id": "abc"         #client id
     }
   ],
   “id": 16
@@ -58,7 +58,7 @@
         "price": "17868.41",        #order price
         "id": 29433,                #order no
         "amount": "0.0281",         #order count
-        "client_id": "abc"          #client_id
+        "client_id": "abc"          #client id
       }
     ]
   ], 
