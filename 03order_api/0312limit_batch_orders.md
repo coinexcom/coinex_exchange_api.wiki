@@ -13,7 +13,7 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | batch_orders| String(json) | Yes | multiple orders json format string |
+  | batch_orders| String(json) | Yes | multiple orders json format string, add option parameter, order option, NORMAL: normal order, IOC: an Immediate or Cancel Order, FOK: Fill or kill Order, MAKER_ONLY: only maker order, default value is NORMAL |
   | market | String | Yes | See <API invocation description·market> |
   | type | String | Yes | sell: sell order;<br>buy: buy order; |
   | amount | String | Yes | order amount, min. 0.001, accurate to 8 decimal places |
