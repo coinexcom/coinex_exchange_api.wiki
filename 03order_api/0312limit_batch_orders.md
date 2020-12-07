@@ -54,7 +54,7 @@ POST https://api.coinex.com/v1/order/batchlimit
   "tonce": 1513746038205,
   "market":"BTCBCH",  # market type
   "account_id":"2",
-  "batch_orders": '[{"source_id": "123", "amount": "56.5", "type": "sell", "price": "10", "client_id": "xxxx"}, {"source_id": "234", "amount": "56.6", "type": "sell", "price": "10.5", "client_id": "xxxxx"}]'
+  "batch_orders": '[{"source_id": "123", "amount": "56.5", "type": "sell", "price": "10", "client_id": "xxxx", "option": "NORMAL"}, {"source_id": "234", "amount": "56.6", "type": "sell", "price": "10.5", "client_id": "xxxxx", "option": "MAKER_ONLY"}]'
 }
 # Response
 {
