@@ -53,6 +53,7 @@
 * [Acquire Loan List](085margin_loan_history)<br>
 * [Place Loan](086margin_loan)<br>
 * [Place Flat](087margin_flat)<br>
+* [Margin Balance Transfer](088margin_transfer)<br>
 
 **Contract API**
 * [Balance Transfer](091balance_transfer)<br>
