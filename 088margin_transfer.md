@@ -8,7 +8,7 @@
 
 * Request Url:[https://api.coinex.com/v1/margin/transfer](https://api.coinex.com/v1/margin/transfer)
 
-* Request body: 
+* Request parameter: 
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
