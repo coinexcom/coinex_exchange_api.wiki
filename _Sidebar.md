@@ -17,7 +17,6 @@
 
 **Account API**
 * [Inquire Account Info](060balance)<br>
-* [Inquire Margin Account Market Info](067margin_account)<br>
 * [Inquire Withdrawal List](061get_withdraw_list)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdrawal](064cancel_withdraw)<br>
@@ -47,6 +46,7 @@
 
 **Margin API**
 * [Inquire Margin Account Info](081margin_account)<br>
+* [Inquire Margin Account Market Info](067margin_account)<br>
 * [Inquire Margin Account of A Currency](082margin_single_account)<br>
 * [Acquire Margin Account Settings](083margin_account_settings)<br>
 * [Acquire Margin Account Settings of A Currency](084margin_single_account_settings)<br>
