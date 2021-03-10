@@ -18,6 +18,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Acquire K-Line Data](024kline)<br>
 * [Acquire Market Information](025marketinfo)<br>
 * [Acquire Single Market Information](026market_single_info)<br>
+* [Acquire AMM Market List](092amm_market_list)<br>
 
 **Account API**
 * [Inquire Account Info](060balance)<br>
