@@ -14,6 +14,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  | market | String | Yes | Market Name |
 
 * Return value description:
 
@@ -41,7 +42,6 @@ GET https://api.coinex.com/v1/margin/account?access_id=4DA36FFC61334695A66F8D290
 {
  "code": 0,
  "data": {
-   "BTCUSDT": {
        "account_id": 1,
        "leverage": 5,
        "market_type": "BTCUSDT",
@@ -69,8 +69,7 @@ GET https://api.coinex.com/v1/margin/account?access_id=4DA36FFC61334695A66F8D290
        },
        "warn_rate": "1.21",
        "liquidation_price": "7078,831",
-   },
-   ......
+   }
  },
  "message": "Ok"
 }
