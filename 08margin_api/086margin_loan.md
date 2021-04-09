@@ -17,7 +17,7 @@
   | market | String | Yes | See<API invocation description·market> |
   | coin_type | String | Yes | Coin type, e.g. BCH |
   | amount | String | Yes | borrow amount |
-
+  |renew | Boolean | No | whether renew order, missing is false |
 * Return value description:
 
   | name | type | description |
