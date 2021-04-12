@@ -2,6 +2,12 @@
 
 Open and simple, CoinEx API makes sure that you can build your own trading tools to achieve a more effective trading strategy. CoinEx API is now available for these features:
 
+## Perpetual API documentation
+
+[Perpetual HTTP API documentation](https://github.com/coinexcom/coinex_perpetual_api/blob/master/perpetual_http_api.md)
+
+[Perpetual WebSocket API documentation](https://github.com/coinexcom/coinex_perpetual_api/blob/master/perpetual_websocket_api.md)
+
 ### HTTP API Introduction
 * [API Invocation Description (**Must Read**)](012security_authorization)<br>
 * [Code Error Description](013error_code)<br>
