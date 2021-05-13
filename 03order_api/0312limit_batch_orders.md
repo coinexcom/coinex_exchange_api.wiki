@@ -47,7 +47,7 @@
 
 ```
 # Request
-POST https://api.coinex.com/v1/order/batchlimit
+POST https://api.coinex.com/v1/order/limit/batch
 # Request.Body
 {
   "access_id":" BFFA64957AA240F6BBEA26F4E07EC0D9",
