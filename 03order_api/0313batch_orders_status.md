@@ -56,6 +56,9 @@ GET https://api.coinex.com/v1/order/status/batch?batch_ids=300021,300022,300033&
         "create_time": 1496761108,        # order placing time
         "deal_amount": "1000",            # executed amount
         "deal_fee": "23564.5798468",      # transaction fee
+        "stock_fee": "111",               # stock transaction fee
+        "money_fee": "222",               # money transaction fee
+        "asset_fee": "222",               # asset transaction fee
         "deal_money": "11782289.9234",    # executed value
         "id": 300021,                     # order no.
         "left": "9.4",                    # unexecuted amount
