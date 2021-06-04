@@ -30,6 +30,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Inquire Account Info](060balance)<br>
 * [Inquire Margin Account Market Info](067margin_account)<br>
 * [Inquire Withdraw List](061get_withdraw_list)<br>
+* [Inquire Market Fee](069market_fee)<br>
 * [Submit A Withdrawal Order](062submit_withdraw)<br>
 * [Cancel Withdraw](064cancel_withdraw)<br>
 * [Inquire Deposit List](065get_deposit_list)<br>
