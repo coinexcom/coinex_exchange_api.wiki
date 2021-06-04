@@ -31,8 +31,11 @@ GET https://api.coinex.com/v1/account/market/fee?access_id=4DA36FFC61334695A66F8
 # Response
 {
     "code": 0,
-    "data": {'taker': '0.001', 'maker': '0.001'},
-    "message": "ok"
+    "data": {
+        "taker": "0.001",
+        "maker": "0.001"
+    },
+    "message": "Success"
 }
 ```
 
