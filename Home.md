@@ -15,6 +15,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 **Common API**
 * [Acquire Currency Rate](070currency_rate)<br>
 * [Acquire Asset Config](071asset_config)<br>
+* [Acquire Site Maintain Info](https://github.com/coinexcom/coinex_exchange_api/wiki/Acquire-Site-Maintain-Info)<br>
 
 **Market API**
 * [Acquire Market List](020market)<br>
