@@ -18,8 +18,8 @@ GET https://api.coinex.com/v1/margin/market
 {
  "code": 0,
  "data": {
-   "BTCUSDT": "1",    # BTCUSDT:market, 1:account ID
-   "BCHUSDT": "2",
+   "BTCUSDT": 1,    # BTCUSDT:market, 1:account ID
+   "BCHUSDT": 2,
    ......
  },
  "message": "Ok"
