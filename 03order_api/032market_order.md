@@ -63,17 +63,24 @@ POST https://api.coinex.com/v1/order/market
 {
   "code": 0,
   "data": {
-    "amount": "56.5",              # order count       
+    "amount": "56.5",              # order count
+    "asset_fee": "0.01",           # asset fee
     "avg_price": "11641.3",        # average order price
     "create_time": 1496798479,     # order placing time 
     "deal_amount": "56.5",         # executed amount
+    "deal_fee": "0.01",            # deal fee
     "deal_money": "657733.4561",   # executed value
+    "fee_asset": "BCH",            # fee asset
+    "fee_discount", "0.01",        # fee discount
+    "finished_time": 1496798479,   # finished time
     "id": 300032,                  # order no.
     "left": "0",                   # unexecuted amount
     "maker_fee_rate": "0.001",     # maker rate
     "market": "BTCBCH",            # market
+    "money_fee": "0.01",           # money fee
     "order_type": "market",        # order type: limit: limit order;market: market order;
     "price": "7000",               # order price
+    "stock_fee": "0.01",           # stock fee
     "source_id": "123",            # user-defined no.
     "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
     "taker_fee_rate": "0.002",     # taker rate
