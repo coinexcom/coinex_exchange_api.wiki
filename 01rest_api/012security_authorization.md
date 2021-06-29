@@ -72,6 +72,7 @@ Add secret\_key to the last string to sign, supposing this is a secret_key: B510
  
 ```
 access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F
+
 ```
 
 ## Use 32-bit MD5 Algorithm Signature
