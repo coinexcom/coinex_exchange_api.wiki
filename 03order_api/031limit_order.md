@@ -29,6 +29,7 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | amount | String | order count |
+  | asset\_fee| String | asset fee |
   | avg\_price | String | average price |
   | create\_time | Interger | time when placing order |
   | deal\_amount | String | count |
@@ -37,10 +38,12 @@
   | finished\_time | Interger | complete time |
   | id | Interger | Order No. |
   | maker\_fee\_rate | String | maker fee |
+  | money\_fee | String | money fee |
   | market | String | See <API invocation description·market>|
   | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
+  | stock\_fee | String | stock fee |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
   | client_id | String | client_id: what you give |
