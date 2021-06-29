@@ -34,6 +34,7 @@
   | deal\_fee | String | transaction fee |
   | deal\_money | String | amount |
   | finished\_time | Interger | complete time |
+  | hide | Boolean | Whether to hide order, default to false |
   | id | Interger | Order No. |
   | maker\_fee\_rate | String | maker fee |
   | market | String | See <API invocation description·market>|
