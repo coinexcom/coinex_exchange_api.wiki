@@ -14,6 +14,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
+  ｜ market |  String | No | Market Name, It will return single market data | 
 
 * Return value description:
 
