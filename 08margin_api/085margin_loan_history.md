@@ -30,7 +30,7 @@
   | loan_amount | String | borrow amount |
   | unflat_amount | String | amount and interest need to repay |
   | expire_time | Integer | expire timestamp |
-  | renew | Integer | 0: close; <br>1: open; |
+  | is_renew | Boolean | false: close; <br>true: open; |
   | day_rate | String | daily interest rate |
   | status | String | pass: in loan;<br> burst: bankrupt;<br> arrears: in debt;<br> finish: paid off;|
 
@@ -52,7 +52,7 @@ GET https://api.coinex.com/v1/margin/loan/history?access_id=4DA36FFC61334695A66F
      "loan_amount": "1.34216421",
      "unflat_amount": "1.00321543",
      "expire_time": 1515896440,
-     "renew": 0,
+     "is_renew": false,
      "status": "pass",
    },
    ...
