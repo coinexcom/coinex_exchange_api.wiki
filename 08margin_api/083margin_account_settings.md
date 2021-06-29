@@ -22,7 +22,7 @@
   | amount | String | maximum loan amount |
   | day_rate | String | daily interest rate |
   | leverage | Integer | maximum leverage |
-   
+  | market  | String  |  Market Name  |
 
 * Example: 
 
