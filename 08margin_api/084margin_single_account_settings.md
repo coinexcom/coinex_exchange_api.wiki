@@ -31,21 +31,21 @@
 GET https://api.coinex.com/v1/margin/config？access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205&market=BTCUSDT
 # Response
 {
- "code": 0,
- "data": {
-   "market": "BTCUSDT",
-   "BTC": {
-     "amount": "1.0",
-     "day_rate": "0.0001",
-     "leverage": 5,
-   },
-   "USDT": {
-     "amount": "500.0",
-     "day_rate": "0.0001",
-     "leverage": 5,
-   },
- },
- "message": "Ok"
+"code": 0,
+"data": {
+"market": "BTCUSDT",
+"leverage": 5,
+"day_rate": "0.0009",
+"BTC": {
+"min_amount": "0.0001",
+"max_amount": "200"
+},
+"USDT": {
+"min_amount": "1",
+"max_amount": "1000000"
+}
+},
+"message": "Success"
 }
 ```
 
