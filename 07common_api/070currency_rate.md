@@ -23,34 +23,15 @@ GET https://api.coinex.com/v1/common/currency/rate
 {
     "code": 0,
     "data": {
-        "BCH_to_USD": {
-            "rate": "1557.83670906"
-        },
-        "BTC_to_USD": {
-            "rate": "9342.2889664"
-        },
-        "CET_to_USD": {
-            "rate": "0.08061917"
-        },
-        "ETH_to_USD": {
-            "rate": "139.52287566"
-        },
-        "GUSD_to_USD": {
-            "rate": "1"
-        },
-        "PAX_to_USD": {
-            "rate": "1"
-        },
-        "TUSD_to_USD": {
-            "rate": "1"
-        },
-        "USDC_to_USD": {
-            "rate": "1"
-        },
-        "USDT_to_USD": {
-            "rate": "1.00239152"
-        }
+        "USDT_to_USD": "1.00003078",
+        "USDC_to_USD": "1",
+        "TUSD_to_USD": "1",
+        "PAX_to_USD": "1",
+        "BTC_to_USD": "34934.26524358",
+        "BCH_to_USD": "525.72618135",
+        "ETH_to_USD": "2128.28550661",
+        "CET_to_USD": "0.05444967"
     },
-    "message": "Ok"
+    "message": "Success"
 }
 ```
