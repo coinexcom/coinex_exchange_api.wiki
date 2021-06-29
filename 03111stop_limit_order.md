@@ -19,7 +19,7 @@
   | price | String | Yes | order price, accurate by market coin precision  |
   | stop_price | String | Yes | order stop price, accurate by market coin precision |
   | source_id | String | no | user defines number and return |
-  |option|String| no| order option, NORMAL: normal order, IOC: an Immediate or Cancel Order, FOK: Fill or kill Order, MAKER_ONLY: only maker order, default value is NORMAL|
+  |option|String| no| order option, NORMAL: normal order, IOC: an Immediate or Cancel Order, default value is NORMAL|
   | account_id | Integer | no | main account ID: 0, margin account ID: See < Inquire Margin Account Market Info >, future account ID: See < Inquire Future Account Market Info > |
   | tonce | Integer | Yes | Tonce is a timestamp with a positive Interger that represents the number of milliseconds from Unix epoch to the current time. Error between tonce and server time can not exceed plus or minus 60s |
   | client_id | String | No | client_id is the custom id of order. Currently, it only supports uppercase and lowercase letters, numbers, hyphens and underlines, and it should be less than 32 bytes.|
