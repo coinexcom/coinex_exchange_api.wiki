@@ -22,6 +22,7 @@
     | access_id | String | Yes | access_id |
     | tonce | Integer | Yes | Millisecond timestamp with an acceptable error range of ± 60s from server time |
     | smart_contract_name | Integer | No | If there are multiple chains for a coin, it needs to be specified. |
+    | is_split | Integer | No | Use Non-zero value to get a splited format |
 
     > Currently, the multi-chain coin is USDT, smart_contract_name can be selected as Omni, ERC20, TRC20
 
