@@ -38,7 +38,8 @@
   | fee\_asset| String | fee asset |
   | fee\_discount| String | fee discount |
   | finished\_time | Integer | complete time |
-  | id | Interger | Order No. |
+  | id | Integer | Order No. |
+  | left | String | left |
   | maker\_fee\_rate | String | maker fee |
   | money\_fee | String | money fee |
   | market | String | See <API invocation description·market>|
