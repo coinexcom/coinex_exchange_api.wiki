@@ -11,6 +11,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
+  | access_id | String | Yes | Access ID |
   | sub_user_name | String | Option | sub account username |
   | coin_type | String | Option | coin type |
   | page | Integer | Option | default 1 |
