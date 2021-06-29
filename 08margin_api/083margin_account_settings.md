@@ -33,18 +33,32 @@ GET https://api.coinex.com/v1/margin/config?access_id=4DA36FFC61334695A66F8D2902
 {
  "code": 0,
  "data": [
-   {
-   "market": "BTCUSDT",
-   "BTC": {
-     "amount": "1.0",
-     "day_rate": "0.0001",
-     "leverage": 5,
-   },
-   "USDT": {
-     "amount": "500.0",
-     "day_rate": "0.0001",
-     "leverage": 5,
-   },
+    {
+      'BTC': {
+        'max_amount': '200',
+        'min_amount': '0.0001'
+      },
+      'USDT': {
+        'max_amount': '1000000',
+        'min_amount': '1'
+      },
+      'day_rate': '0.0009',
+      'leverage': 5,
+      'market': 'BTCUSDT'
+    },
+    {
+      'ETH': {
+        'max_amount': '2000',
+        'min_amount': '0.01'
+      },
+      'USDT': {
+        'max_amount': '1000000',
+        'min_amount': '1'
+      },
+      'day_rate': '0.0009',
+      'leverage': 5,
+      'market': 'ETHUSDT'
+    },
    ...
  ]
  "message": "Ok"
