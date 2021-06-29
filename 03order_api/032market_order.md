@@ -30,13 +30,17 @@
   | deal\_amount | String | count |
   | deal\_fee | String | transaction fee |
   | deal\_money | String | amount |
-  | finished\_time | Interger | complete time |
-  | id | Interger | Order No. |
+  | fee\_asset | String | fee asset |
+  | fee\_discount | String | fee discount |
+  | finished\_time | Integer | complete time |
+  | id | Integer | Order No. |
+  | left | String | left amount |
   | maker\_fee\_rate | String | maker fee |
   | market | String | See <API invocation description·market>|
   | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
   | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
+  | stock\_fee | String | stock fee |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
   | client_id | String | return what you give |
