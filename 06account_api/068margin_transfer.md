@@ -11,6 +11,7 @@
 
   | name | type | required | description |
   | :--- | :--- | :--- | :---|
+  | access_id | String | Yes | access_id |
   | from_account | Integer | Yes | the remitting account ID, main account ID:0, margin account ID: See < Inquire Margin Account Market Info> |
   | to_account | Integer | Yes | the remitting account ID, main account ID:0, margin account ID: See < Inquire Margin Account Market Info> |
   | coin_type | String | Yes | Coin type, e.g. BCH |
