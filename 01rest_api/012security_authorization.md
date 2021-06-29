@@ -71,14 +71,14 @@ access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&to
 Add secret\_key to the last string to sign, supposing this is a secret_key: B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F: 
  
 ```
-access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F 
+access_id=4DA36FFC61334695A66F8D29020EB589&amount=1.0&market=BTCBCH&price=680&tonce=1513746038205&type=buy&secret_key=B51068CF10B34E7789C374AB932696A05E0A629BE7BFC62F
 ```
 
 ## Use 32-bit MD5 Algorithm Signature
 
 Use MD5 algorithm to encrypt the signature string, convert encrypted result to uppercase, get signature data and put signature data in **HTTP Header - authorization**:
 ```
-authorization: C6F0DDA352101C2258F992A277397F4A
+authorization: 610AB90A1D31D45901D173E4F59C9384
 ```
 ## Support Market List
    [https://api.coinex.com/v1/market/list](https://api.coinex.com/v1/market/list)  
