@@ -22,20 +22,27 @@
   | name | type | description |
   | :--- | :--- | :--- |
   | amount | String | order count |
+  | asset\_fee| String | asset fee |
   | avg\_price | String | average price |
   | create\_time | Interger | time when placing order |
   | deal\_amount | String | count |
   | deal\_fee | String | transaction fee |
-  | deal\_money | String | executed value |
-  | finished\_time | Interger | complete time |
-  | id | Interger | Order No. |
+  | deal\_money | String | amount |
+  | fee\_asset| String | fee asset |
+  | fee\_discount| String | fee discount |
+  | finished\_time | Integer | complete time |
+  | id | Integer | Order No. |
+  | left | String | left |
   | maker\_fee\_rate | String | maker fee |
+  | money\_fee | String | money fee |
   | market | String | See <API invocation description·market>|
   | order\_type | String | limit:limit order;<br>market:market order;|
   | price | String | order price |
-  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed;<br>cancel: cancelled;<br>To guarantee server performance, all cancelled unexecuted orders will be deleted. |
+  | status | String | not\_deal: unexecuted;<br>part\_deal: partly executed;<br>done: executed; |
+  | stock\_fee | String | stock fee |
   | taker\_fee\_rate | String | taker fee |
   | type | String | sell: sell order;<br>buy: buy order;|
+  | client_id | String | client_id: what you give |
 
 * Example: 
 
@@ -51,25 +58,28 @@ GET https://api.coinex.com/v1/order/status/batch?batch_ids=300021,300022,300033&
     {
       "code": 0,
       "data": {
-        "amount": "1000",                 # order count
-        "avg_price": "11782.28",          # average executed price
-        "create_time": 1496761108,        # order placing time
-        "deal_amount": "1000",            # executed amount
-        "deal_fee": "23564.5798468",      # transaction fee
-        "stock_fee": "111",               # stock transaction fee
-        "money_fee": "222",               # money transaction fee
-        "asset_fee": "222",               # asset transaction fee
-        "deal_money": "11782289.9234",    # executed value
-        "id": 300021,                     # order no.
-        "left": "9.4",                    # unexecuted amount
-        "maker_fee_rate": "0.001",        # maker fee
-        "market": "BTCBCH",               # market
-        "order_type": "limit",            # order type
-        "price": "7000",                  # order price
-        "status": "done",                 # order status
-        "taker_fee_rate": "0.002",        # taker fee
-        "type": "sell"                    # order type
-        },
+    "amount": "56.5",              # order count
+    "asset_fee": "0.01"            # asset fee       
+    "avg_price": "11641.3",        # average order price
+    "create_time": 1496798479,     # order placing time 
+    "deal_amount": "56.5",         # executed amount
+    "deal_fee": "1315.4669122",    # transaction fee
+    "deal_money": "657733.4561",   # executed value
+    "fee_asset": "BCH",            # fee asset
+    "fee_discount": "0.01",        # fee discount
+    "id": 300032,                  # order no.
+    "left": "0",                   # unexecuted amount
+    "maker_fee_rate": "0.001",     # maker rate
+    "market": "BTCBCH",            # market
+    "money_fee": "0.01",           # money fee
+    "order_type": "limit",         # order type: limit: limit order;market: market order;
+    "price": "10",                 # order price
+    "source_id": "123",            # user-defined no.
+    "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
+    "taker_fee_rate": "0.002",     # taker rate
+    "type": "sell",                # order type: sell: sell;buy: buy;
+    "client_id": "xxx",            # client_id: return what you give
+  },
       "message": "",
      },
     ......
