@@ -52,28 +52,28 @@ DELETE https://api.coinex.com/v1/order/pending/batch?batch_ids=123,234,345&marke
       {
         "code": 0,
         "data": {
-    "amount": "56.5",              # order count
-    "asset_fee": "0.01"            # asset fee       
-    "avg_price": "11641.3",        # average order price
-    "create_time": 1496798479,     # order placing time 
-    "deal_amount": "56.5",         # deal amount
-    "deal_fee": "1315.4669122",    # transaction fee
-    "deal_money": "657733.4561",   # executed value
-    "fee_asset": "BCH",            # fee asset
-    "fee_discount": "0.01",        # fee discount
-    "id": 300032,                  # order no.
-    "left": "0",                   # unexecuted amount
-    "maker_fee_rate": "0.001",     # maker rate
-    "market": "BTCBCH",            # market
-    "money_fee": "0.01",           # money fee
-    "order_type": "limit",         # order type: limit: limit order;market: market order;
-    "price": "10",                 # order price
-    "source_id": "123",            # user-defined no.
-    "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
-    "taker_fee_rate": "0.002",     # taker rate
-    "type": "sell",                # order type: sell: sell;buy: buy;
-    "client_id": "xxx",            # client_id: return what you give
-  },
+            "amount": "56.5",              # order count
+            "asset_fee": "0.01",            # asset fee       
+            "avg_price": "11641.3",        # average order price
+            "create_time": 1496798479,     # order placing time 
+            "deal_amount": "56.5",         # deal amount
+            "deal_fee": "1315.4669122",    # transaction fee
+            "deal_money": "657733.4561",   # executed value
+            "fee_asset": "BCH",            # fee asset
+            "fee_discount": "0.01",        # fee discount
+            "id": 300032,                  # order no.
+            "left": "0",                   # unexecuted amount
+            "maker_fee_rate": "0.001",     # maker rate
+            "market": "BTCBCH",            # market
+            "money_fee": "0.01",           # money fee
+            "order_type": "limit",         # order type: limit: limit order;market: market order;
+            "price": "10",                 # order price
+            "source_id": "123",            # user-defined no.
+            "status": "done",              # order status: done:executed;part_deal:partly executed;not_deal:unexecuted;
+            "taker_fee_rate": "0.002",     # taker rate
+            "type": "sell",                # order type: sell: sell;buy: buy;
+            "client_id": "xxx",            # client_id: return what you give
+          },
         "message": "",
       },
   ......
