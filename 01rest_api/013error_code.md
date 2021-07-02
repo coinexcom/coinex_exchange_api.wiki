@@ -6,6 +6,8 @@
 | 1 | Error |
 | 2 | Parameter error |
 | 3 | Internal error |
+| 23 | IP not allow |
+| 24 | Access id not exist |
 | 25 | Signature error |
 | 35 | Service unavailable |
 | 36 | Service timeout |
