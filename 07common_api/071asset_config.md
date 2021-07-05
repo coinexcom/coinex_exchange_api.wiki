@@ -32,13 +32,8 @@ GET https://api.coinex.com/v1/common/asset/config
     "code": 0,
     "data": {
         "ADA": {
-            "can_deposit": true,
-            "can_withdraw": true,
-            "deposit_least_amount": "140",
-            "withdraw_least_amount": "140",
-            "withdraw_tx_fee": "73"
-        },
-        "ARN": {
+            "asset": "ADA",
+            "chain": "ADA",
             "can_deposit": true,
             "can_withdraw": true,
             "deposit_least_amount": "140",
@@ -46,6 +41,8 @@ GET https://api.coinex.com/v1/common/asset/config
             "withdraw_tx_fee": "73"
         },
         "BCH": {
+            "asset": "BCH",
+            "chain": "BCH",
             "can_deposit": true,
             "can_withdraw": true,
             "deposit_least_amount": "140",
