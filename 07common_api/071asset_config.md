@@ -15,6 +15,8 @@
 
   | name | type | description |
   | :--- | :--- | :--- |
+  | asset | String | coin type |
+  | chain | String | chain name|
   | can_deposit | bool | coin type deposit status|
   | can_withdraw | bool | coin type withdraw status |
   | deposit_least_amount | String | deposit least amount |
