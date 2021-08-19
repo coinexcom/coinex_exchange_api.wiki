@@ -4,10 +4,7 @@
 ```json
 {"code":0,
 "data":{"coin_address":"0xe2a7a56c420a6fd754b51199b3777d02016ca2ae",
-        "create_time":1544791199,
-        "deposit_address_id":534363,
-        "is_bitcoin_cash":false,
-        "status":"pass"},
+        "is_bitcoin_cash":false},
 "message":"\u6210\u529f"}
 ```
 
