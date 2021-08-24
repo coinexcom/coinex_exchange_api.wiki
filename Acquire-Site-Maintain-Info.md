@@ -1,6 +1,6 @@
 # Acquire Site Maintain Info
 
-* Request description: Acquire Site Maintain Info (Within thirty minutes)
+* Request description: Acquire Site Maintain Info
 * Request type: GET 
 * Signature required: No
 * Request Url:[https://api.coinex.com/v1/common/maintain/info](https://api.coinex.com/v1/common/maintain/info)  
@@ -13,7 +13,7 @@
 GET https://api.coinex.com/v1/common/maintain/info
 # Response
 
-## Not in Maintain Mode (Within thirty minutes) 
+## No scheduled maintenance within 30 mins
 ``` json
 {
   "code": 0,
@@ -23,7 +23,7 @@ GET https://api.coinex.com/v1/common/maintain/info
   "message": "Success"
 }
 ```
-## to be Maintain Mode Within thirty minutes
+## Scheduled maintenance within 30 mins
 ``` json
 {
     "code": 0,
@@ -35,7 +35,7 @@ GET https://api.coinex.com/v1/common/maintain/info
     "message": "Success"
 }
 ```
-## in Maintain Mode
+## Under maintenance
 ```json
 {
     "code": 5000,
