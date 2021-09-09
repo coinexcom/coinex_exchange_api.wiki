@@ -1,4 +1,4 @@
-# Acquire Unexecuted Plan Order List
+# Acquire Executed Plan Order List
 
 * Request description: Acquire Executed Plan Order List. 
 * Request type: GET 
