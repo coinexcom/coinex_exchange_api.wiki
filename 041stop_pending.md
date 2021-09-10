@@ -1,6 +1,6 @@
-# Acquire Unexecuted Plan Order List
+# Acquire Unexecuted Stop Order List
 
-* Request description: Acquire Unexecuted Plan Order List. 
+* Request description: Acquire Unexecuted Stop Order List. 
 * Request type: GET 
 * Signature required: Yes
 * Rate limit: 100/10s
