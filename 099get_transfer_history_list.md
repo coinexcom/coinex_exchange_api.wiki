@@ -14,7 +14,7 @@
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
   | transfer_type | String | Yes | choices is one of transfer_in or transfer_out. |
-  | coin_type | String | No | Coin type, e.g. BCH.  Filter its withdrawal list when the parameter is passed. |
+  | asset | String | No | Coin type, e.g. BCH.  Filter its withdrawal list when the parameter is passed. |
   | start_time | String | No | YY-mm-dd hh:MM for query time start. |
   | end_time | String | No | YY-mm-dd hh:MM for query time end. |
   | page | Interger | No | Page, start from 1 |
@@ -25,7 +25,7 @@
   | name | description |
   | :--- | :--- |
   | amount | operate amount |
-  | coin_type | operate coin type |
+  | asset | operate asset |
   | transfer_type | transfer_in or transfer_out |
   | created_at | timestamp of created |
   
@@ -40,7 +40,7 @@ GET https://api.coinex.com/v1/contract/transfer/history?access_id=4DA36FFC613346
     "data": [
         {
         "amount": "0.1",
-        "coin_type": "BTC",
+        "asset": "BTC",
         "transfer_type": "transfer_in",
         "created_at": 1624860657
       }
