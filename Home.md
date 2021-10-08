@@ -42,7 +42,7 @@ Open and simple, CoinEx API makes sure that you can build your own trading tools
 * [Inquire Sub Account Balance](074sub_account_balance)<br>
 * [Inquire Sub Account Balance History](074sub_account_balance_history)<br>
 * [Acquire Credit Account Info](100acquire_credit_account_info)<br>
-* [Inquire Account Balance History](099get_balance_history_list)<br>
+* [Inquire Perpetual Transfer History](099get_transfer_history_list)<br>
 
 **Trading API**
 * [Place Limit Order](031limit_order)<br>
