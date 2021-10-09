@@ -13,7 +13,7 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
-  | transfer_type | String | No | choices is one of transfer_in or transfer_out. |
+  | transfer_type | String | No | choices is one of in or out. |
   | asset | String | No | Coin type, e.g. BCH.  Filter its withdrawal list when the parameter is passed. |
   | start_time | Interger | No | Timestamp for query time start. |
   | end_time | Interger | No | Timestamp for query time end. |
@@ -26,7 +26,7 @@
   | :--- | :--- |
   | amount | operate amount |
   | asset | operate asset |
-  | transfer_type | transfer_in or transfer_out |
+  | transfer_type | in or out |
   | created_at | timestamp of created |
   
 * Example: 
