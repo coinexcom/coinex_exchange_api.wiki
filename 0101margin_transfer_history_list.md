@@ -13,6 +13,7 @@
   | name | type | required | description |
   | :--- | :--- | :--- | :--- |
   | access_id | String | Yes | access_id |
+  | market | String | No | e.g. BTCUSDT |
   | transfer_type | String | No | choices is one of in or out. |
   | asset | String | No | Coin type, e.g. BCH.  Filter its withdrawal list when the parameter is passed. |
   | start_time | Interger | No | Timestamp for query time start. |
