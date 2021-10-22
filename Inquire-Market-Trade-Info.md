@@ -23,7 +23,7 @@ GET https://api.coinex.com/v1/order/market/trade/info?access_id=4DA36FFC61334695
 {
     "code": 0,
     "data": {
-        "ZENUSDT": {
+        "BTCUSDT": {
             "depths": [
                 "1",
                 "0.1",
