@@ -11,8 +11,8 @@
 * Return value description:
 
 
--    UserTakerTradeFee = min(MarketTakerFee, UserTakerFee)
--    UserMakerTradeFee = min(MarketMakerFee, UserMakerFee)
+-    UserOrderTakerTradeFee = min(MarketTakerFee, UserTakerFee)
+-    UserOrderMakerTradeFee = min(MarketMakerFee, UserMakerFee)
      
     
 Market Fee info in [Market Fee Info](https://github.com/coinexcom/coinex_exchange_api/wiki/Inquire-Market-Trade-Info)    
