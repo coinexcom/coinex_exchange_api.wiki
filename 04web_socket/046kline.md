@@ -10,9 +10,9 @@
   "method":"kline.query",
   "params":[
     "BTCBCH",              #1.market: See<API invocation description·market> 
-    60                     #2.second for each cycle now supports: 1min,3min,5min,15min,30min,1hour,2hour,4hour,6hour,12hour,1day,3day,1week.
-    1629599859,            #3.start time
-    1629599859             #4.end time
+    1629599859,            #2.start time
+    1629599859,            #3.end time
+    60                     #4.second for each cycle now supports: 1min,3min,5min,15min,30min,1hour,2hour,4hour,6hour,12hour,1day,3day,1week.
   ],
   "id": 5
 }
