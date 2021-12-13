@@ -22,7 +22,7 @@
 
 ```
 # Request
-POST https://api.coinex.com/v1/sub_account/register?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205
+POST https://api.coinex.com/v1/sub_account/register?access_id=4DA36FFC61334695A66F8D29020EB589&tonce=1513746038205&sub_user_name=foo&password=FOO2333
 # Response
 {
     "code": 0,
