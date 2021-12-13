@@ -7,7 +7,7 @@
 * Request Header:
   authorization:"xxxx"(32-digit capital letters, see generating method in \<API invocation instruction\>)
 
-* Request Url:[https://api.coinex.com/v1/sub_account/frozen](https://api.coinex.com/v1/sub_account/frozen)
+* Request Url:[https://api.coinex.com/v1/sub_account/unfrozen](https://api.coinex.com/v1/sub_account/unfrozen)
 
 * Request parameter:
 
