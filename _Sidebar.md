@@ -29,8 +29,8 @@
 * [Generate deposit address](073generate_new_deposit_address)<br>
 * [Inquire Sub Account Balance](074sub_account_balance)<br>
 * [Inquire Sub Account Balance History](074sub_account_balance_history)<br>
-* [Create Sub-Account](Create-Sub-Account)<br>
-* [Frozen Credit Account Info](Frozen-Sub-Account)<br>
+* [Create Sub Account](Create-Sub-Account)<br>
+* [Frozen Sub Account](Frozen-Sub-Account)<br>
 * [Unfrozen Sub Account](Unfrozen-Sub-Account)<br>
 * [Acquire Credit Account Info](100acquire_credit_account_info)<br>
 
