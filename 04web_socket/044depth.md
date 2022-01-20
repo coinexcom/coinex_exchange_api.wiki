@@ -56,7 +56,8 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
   "params":[
     "BTCBCH",               #1.market: See<API invocation description·market> 
     5,                      #2.limit: Count limit
-    "0"                     #3.interval: Merge，String
+    "0",                    #3.interval: Merge，String
+    true                    #4.diff, Boolen, Optional, default is true          
   ],
   "id":15
 }
@@ -103,11 +104,13 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
       "BTCBCH",               #1.market: See<API invocation description·market> 
       5,                      #2.limit: Count limit
       "0"                     #3.interval: Merge，String
+      true                    #4.diff, Boolen, Optional, default is true
     ],
     [
       "BTCUSDT",              
       5,                      
-      "0"                     
+      "0",
+      false               
     ],
     [
       ...
@@ -139,45 +142,4 @@ if there is no bids, the checksum string will be ask1_price:ask1_amount:ask2_pri
   ], 
   "id": null
 }
-```
-
-* ### Subscribe full market depth, support full depth data of market in websocket subscription
-
-```
-#Example
-
-#Request
-{
-  "method":"depth.subscribe_full",
-  "params":[
-    "BTCBCH",           #1.market: See<API invocation description·market> 
-    20,                 #2.limit: Count limit, Integer
-    "0"                 #3.interval: Merge，String
-  ],
-  "id":15
-}
-
-#notify
-
-[
-    true,
-    {
-        "asks": [
-            ["10000.00", "10.00000000"], ["10001.00", "10.00000000"]
-        ],
-        "bids": [
-            ["9999.00", "1.50000000"], 
-            ["9998.00", "1.50000000"], 
-            ["9997.00", "8.00000000"], 
-            ["9996.00", "135.00000000"]
-        ],
-        "last": "0.10",
-        "time": 1574838026364,
-        "checksum": 216578179
-    },
-    "BTCUSDT"],
-    "id": null
-    },
-    "BTCUSDT"
-]
 ```
