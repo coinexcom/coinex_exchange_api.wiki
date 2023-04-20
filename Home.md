@@ -1,11 +1,8 @@
 # CoinEx Quantitative Trading API Introduction
 
-This document is now deprecated as the information it contains is outdated or no longer applicable.
-Please visit our new website or documentation center for the latest information and resources.
-The following is our new access link: [coinex_api_doc](https://viabtc.github.io/coinex_api_en_doc/)
-We appreciate your attention and visit, and hope that our new document can provide you with better 
-help and guidance.If you have any questions regarding this, please feel free to contact our customer
-service team.
+Please kindly be noted that this document is no longer applicable. For the latest version, please visit our website through the link ‘[coinex_api_doc](https://viabtc.github.io/coinex_api_en_doc/)’.
+With the open and simple CoinEx API, you can now build your own trading tools to achieve a more effective trading strategy.
+We appreciate your attention and hope that our updated document provides you with better help and guidance. If you have any questions, please don’t hesitate to email our CS Team at [support@coinex.com](mailto:support@coinex.com).
 
 
 Open and simple, CoinEx API makes sure that you can build your own trading tools to achieve a more effective trading strategy. CoinEx API is now available for these features:
